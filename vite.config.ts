@@ -28,7 +28,7 @@ export default defineConfig({
         globIgnores: ['videos/**'],
         maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
         navigateFallback: '/index.html',
-        navigateFallbackDenylist: [/^\/api\//],
+        navigateFallbackDenylist: [/^\/api\//, /^\/$/, /^\/landing-v2\.html$/],
         runtimeCaching: [
           // Patient data and AI calls are never cached by the service worker.
           { urlPattern: ({ url }) => url.pathname.startsWith('/api/'), handler: 'NetworkOnly' },
