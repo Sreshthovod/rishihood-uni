@@ -1,0 +1,138 @@
+export const te = {
+  // Brand & Header
+  appTitle: 'స్నేహ',
+  appSubtitle: 'కాగ్నిటివ్ కేర్',
+  companionSubtitle: 'మీ ఆత్మీయ జ్ఞాపక తోడు',
+  namaste: 'నమస్కారం',
+  peacefulMorning: 'ప్రశాంతమైన ఉదయం',
+  todayQuote: '"మీ చిరునవ్వు అందరికీ ఆనందాన్ని ఇస్తుంది. రండి, మన తీపి జ్ఞాపకాలను నెమరువేసుకుందాం."',
+  editProfileMemories: 'ప్రొఫైల్ & జ్ఞాపకాలు మార్చండి',
+  talkToSneha: 'స్నేహతో మాట్లాడండి',
+  tapAnytimeToSpeak: 'మాట్లాడటానికి ఎప్పుడైనా తాకండి',
+  
+  // Vitality & Metrics
+  todayVitality: 'ఈనాటి మానసిక ఉల్లాసం',
+  optimal: 'అత్యుత్తమం',
+  continuousPersonalization: 'వ్యక్తిగత అనుకూలన విధానం',
+  adaptiveCycleDesc: 'నిరంతర అధ్యయనం',
+  tryObserveLearnAdapt: 'ప్రయత్నం → గమనింపు → నేర్చుకోవడం → మార్పు',
+  memoryBankSize: 'జ్ఞాపకాల సంఖ్య',
+  facts: 'విషయాలు',
+  offlineKnowledgeGraph: 'సురక్షిత ఆఫ్లైన్ సమాచారం',
+
+  // Navigation & Modes
+  highContrast: 'హై కాంట్రాస్ట్',
+  patient: 'రోగి మోడ్',
+  caregiver: 'సంరక్షకుడు',
+  clinical: 'వైద్యుల నివేదిక',
+  enterPin: 'భద్రతా పిన్ నమోదు చేయండి',
+  pinDescription: 'క్లినికల్ వివరాల కోసం 4 అంకెల పిన్ నమోదు చేయండి.',
+  defaultPinNote: 'డెమో పిన్: 1234',
+  cancel: 'రద్దు చేయండి',
+  verify: 'ధృవీకరించండి',
+  incorrectPin: 'తప్పు పిన్. (డెమో పిన్: 1234)',
+
+  // Voice Companion
+  voiceTitle: 'స్నేహతో ద్విముఖ సంభాషణ',
+  voiceSubtitle: 'తెలుగులో సంభాషణ • జ్ఞాపకశక్తి తోడు',
+  listeningVoice: '🎙️ మీ మాటలు వింటున్నాను...',
+  listeningDesc: 'నిదానంగా, సహజంగా మాట్లాడండి',
+  snehaSpeaking: 'స్నేహ మాట్లాడుతోంది',
+  listenResponse: 'సమాధానం వినండి',
+  tapToSpeakBtn: 'స్నేహతో మాట్లాడటానికి ఇక్కడ నొక్కండి',
+  orTapTopic: 'లేదా క్రింది అంశాలలో ఒకదాన్ని ఎంచుకోండి',
+  hearAloud: 'వినండి',
+  typePlaceholder: 'లేదా టైప్ చేసి మాట్లాడండి...',
+  memoryUpdated: 'జ్ఞాపకాల నిధి అప్‌డేట్ అయింది:',
+  voiceClose: 'సంభాషణ ముగించు',
+
+  // Contextual Reminders & Care
+  contextualTitle: 'నిత్య జీవిత సందర్భాలు & జ్ఞాపకాలు',
+  innovationBadge: 'ఆవిష్కరణ #2',
+  contextualSubtitle: 'టీ సమయం, తోట మరియు కుటుంబంతో అనుసంధానించబడిన మధుర క్షణాలు',
+  recalledBadge: 'గుర్తుచేసుకున్నారు',
+  yourAnswer: 'మీ సమాధానం:',
+  verifiedMemory: '(జ్ఞాపకాల నిధి ద్వారా ధృవీకరించబడింది)',
+  medicationsTitle: 'స్వతంత్ర ఔషధ రిమైండర్లు',
+  medicationsSubtitle: 'ఖచ్చితమైన భద్రతా హెచ్చరికలు • ఆటలపై ఆధారపడవు',
+  strictIndependence: 'పూర్తి వైద్య రక్షణ',
+  takenAtTime: '✓ తీసుకున్న సమయం:',
+  markTaken: 'తీసుకున్నాను',
+  markNotTaken: 'ఇంకా తీసుకోలేదు',
+
+  // Cognitive Activity Engine
+  activitiesTitle: 'రోజువారీ జ్ఞాపకశక్తి వ్యాయామాలు',
+  activitiesSubtitle: 'మనస్సును ఉల్లాసంగా, జ్ఞాపకశక్తిని చురుగ్గా ఉంచేందుకు సరదా వ్యాయామాలు.',
+  startExercise: 'ప్రారంభించండి',
+  backToActivities: 'జాబితాకు తిరిగి వెళ్లండి',
+  adaptedLevel: 'అనుకూల స్థాయి',
+  ofFive: 'లో 5',
+  questionProgress: 'ప్రశ్న',
+  ofTotal: 'లో',
+  scoreLabel: 'స్కోరు:',
+  needHint: 'క్లూ కావాలా?',
+  showClue: 'క్లూ చూడండి',
+  clueOne: 'క్లూ 1:',
+  clueTwo: 'క్లూ 2:',
+  wellDone: 'చాలా బాగుంది! అద్భుతంగా చేశారు!',
+  splendidJob: 'మంచి ప్రయత్నం',
+  remarkableObservation: 'అద్భుతమైన పరిశీలన!',
+  perfectSequencing: 'సరియైన వరుస క్రమం!',
+  splendidRecall: 'చక్కటి జ్ఞాపకం!',
+  takeYourTime: 'నెమ్మదిగా ఆలోచించండి, కంగారు లేదు.',
+  verifySequence: 'క్రమాన్ని సరిచూడండి',
+  nextPuzzle: 'తర్వాతి వ్యాయామం',
+  finishHome: 'హోమ్‌కు తిరిగి వెళ్లండి',
+  readyForQuestions: 'ప్రశ్నలకు సిద్ధం',
+  listenStory: 'స్నేహ చదివే కథ వినండి',
+  pauseVoice: 'ఆపండి',
+
+  // Activity Modules Titles & Descs
+  photoRecall: 'ఫోటో జ్ఞాపకం',
+  photoRecallDesc: 'కుటుంబసభ్యులు మరియు పాత జ్ఞాపకాలను గుర్తుపట్టండి',
+  photoQuestion: 'ఈ ఫోటోలో ఉన్న ఆత్మీయులు ఎవరు?',
+  photoClueIntro: 'ముఖాన్ని శ్రద్ధగా చూసి పాత జ్ఞాపకాలను గుర్తుతెచ్చుకోండి.',
+  
+  objectRecognition: 'వస్తువుల గుర్తింపు',
+  objectRecognitionDesc: 'రోజువారీ వస్తువులను సరళమైన క్లూలతో గుర్తించండి',
+  objectQuestion: 'ఈ వస్తువు పేరు చెప్పగలరా?',
+  categoryLabel: 'విభాగం',
+
+  patternSequence: 'క్రమ పద్ధతి',
+  patternSequenceDesc: 'రోజువారీ పనులను వరుస క్రమంలో అమర్చండి',
+
+  storyRecall: 'కథల జ్ఞాపకం',
+  storyRecallDesc: 'మంచి కథ విని ముఖ్యాంశాలు గుర్తుంచుకోండి',
+
+  routineRecall: 'దినచర్య జ్ఞాపకం',
+  routineRecallDesc: 'మీ రోజువారీ సమయాలను గుర్తుచేసుకోండి',
+  routineQuestion: 'సాధారణంగా మీరు ఈ పనిని ఏ సమయంలో చేస్తారు?',
+
+  // Caregiver Portal
+  caregiverTitle: 'మాడ్యూల్ 9 • సంరక్షకుల విభాగం & పర్యవేక్షణ',
+  caregiverSubtitle: 'ప్రత్యక్ష పర్యవేక్షణ',
+  tabOverview: 'మానసిక చురుకుదనం',
+  tabAnomalies: 'స్థిరమైన మార్పులు',
+  tabMemoryBank: 'జ్ఞాపకాల నిధి',
+  tabTelemetry: 'డేటా & అడాప్టివ్ సైకిల్',
+  vitalityCardTitle: '7 రోజుల జ్ఞాపకశక్తి స్థితి',
+  latencyCardTitle: 'స్పందించే సగటు సమయం',
+  anomaliesCardTitle: 'గమనించవలసిన మార్పులు',
+  sessionsCardTitle: 'పూర్తయిన సెషన్లు',
+  anomalyCalloutTitle: 'సంరక్షకుల ధృవీకరణ సూత్రం',
+  anomalyCalloutDesc: '7 రోజులకు పైగా కనిపించే మార్పులను మాత్రమే స్నేహా గమనిస్తుంది. ఒకరోజు అలసటను వ్యాధిగా పరిగణించదు.',
+  verifyActiveFlag: 'మార్పును ధృవీకరించండి',
+
+  // Clinical Report
+  doctorReportTitle: 'మాడ్యూల్ 10 • వైద్యుల నివేదిక',
+  doctorReportSubtitle: 'వైద్యుల విశ్లేషణ కోసం నివేదిక • ప్రింట్ లేదా పిడిఎఫ్ కోసం సిద్ధం',
+  printReport: 'ప్రింట్ / పిడిఎఫ్ సేవ్',
+  clinicalNoticeHeader: 'క్లినికల్ వినియోగ నోటీసు & డిస్క్లైమర్:',
+  clinicalNoticeBody: 'ఈ నివేదిక రోజువారీ కార్యకలాపాల పరిశీలన మాత్రమే. ఇది అల్జీమర్స్ లేదా డిమెన్షియాకు సంబంధించిన అధికారిక రోగనిర్ధారణ కాదు.',
+
+  // Spoken feedback strings for TTS
+  voiceSpokenCorrect: 'చాలా బాగుంది! మీ సమాధానం ఖచ్చితంగా సరిపోయింది.',
+  voiceSpokenTryAgain: 'పర్వాలేదు, నెమ్మదిగా ఆలోచించి మళ్లీ ప్రయత్నించండి.',
+  voiceSpokenClue: 'ఇదిగో మీకు ఒక చిన్న క్లూ:',
+  voiceSpokenPerfectSequence: 'అద్భుతం! అన్ని పనులు సరైన క్రమంలో అమర్చబడ్డాయి.'
+};

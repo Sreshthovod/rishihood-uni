@@ -1,0 +1,138 @@
+export const brx = {
+  // Brand & Header
+  appTitle: 'স্নেহা (SNEHA)',
+  appSubtitle: 'बयोज्येष्ठनि गोसो आरो गोसोखांथि',
+  companionSubtitle: 'नोंथांनि सानफ्रोमनि अनजालु लोगो',
+  namaste: 'खुलुमबाय',
+  peacefulMorning: 'मोजां फुं',
+  todayQuote: '"नोंथांनि मिनिनाया बयनिसिमबो शान्ति लाबोयो। फै जों गोसोखौ गोजां लाखिनानै गोजाम बाथ्राफोरखौ गोसोखां दिनै।"',
+  editProfileMemories: 'प्रफाइल आरो गोसोखांथि सोलाय',
+  talkToSneha: 'स्नेहाजों रायलाय',
+  tapAnytimeToSpeak: 'बुंनो थु',
+  
+  // Vitality & Metrics
+  todayVitality: "दिनैनि गोसोनि गोहो",
+  optimal: 'मोजांथार',
+  continuousPersonalization: 'गावआरि गोरोबनाय',
+  adaptiveCycleDesc: 'सोलिबाय थानाय रोखोम',
+  tryObserveLearnAdapt: 'नाजा → नायबिजिर → सोलों → गोरोबहो',
+  memoryBankSize: 'गोसोखांथि भान्दार',
+  facts: 'था',
+  offlineKnowledgeGraph: 'अफलाइन गियान',
+
+  // Navigation & Modes
+  highContrast: 'गोजों मड (High Contrast)',
+  patient: 'बयोज्येष्ठ (Patient)',
+  caregiver: 'फाहामगिरि (Caregiver)',
+  clinical: 'डाक्टर (Doctor)',
+  enterPin: 'पिन सो (PIN)',
+  pinDescription: 'हाबनो थाखाय ४-अनजिमानि पिन हो।',
+  defaultPinNote: 'डेमो पिन: 1234',
+  cancel: 'नेवसि',
+  verify: 'आनजाद खालाम',
+  incorrectPin: 'गोरोन्थि पिन।',
+
+  // Voice Companion
+  voiceTitle: 'स्नेहाजों रावजों रायलायनाय',
+  voiceSubtitle: 'बर’ रावजों रायलायो • गोसोखांथि सानथ्रि गोहो गोनां',
+  listeningVoice: '🎙️ नोंथांनि रावखौ खोनासंनो...',
+  listeningDesc: 'गावनि गोसोबायदि रोखायै बुं',
+  snehaSpeaking: 'स्नेहाया बुंगासिनो दं',
+  listenResponse: 'स्नेहानि फिननायखौ खोनासन्दों',
+  tapToSpeakBtn: 'स्नेहाजों रायलायनो थु',
+  orTapTopic: 'एबा गाहायनि बाथ्राफोरखौ सायख',
+  hearAloud: 'खोनासं',
+  typePlaceholder: 'एबा बेयाव लिरनानै रायलाय...',
+  memoryUpdated: 'गोसोखांथि गोदान जाबाय:',
+  voiceClose: 'बन्द खालाम',
+
+  // Contextual Reminders & Care
+  contextualTitle: 'जिउनि गोसोखांथि सम',
+  innovationBadge: 'गोदान दिहुनथाय #२',
+  contextualSubtitle: 'फुंनि साहा, बारि आरो अनजालु बाथ्राफोरजों गोसोखांनाय',
+  recalledBadge: 'गोसोखांबाय',
+  yourAnswer: 'नोंथांनि फिननाय:',
+  verifiedMemory: '(गोसोखांथिनि आनजाद)',
+  medicationsTitle: 'मुली आरो गोसोखांहोनाय',
+  medicationsSubtitle: 'सावथियारि सांग्रांथि • जेब्लाबो नांगौ',
+  strictIndependence: 'गावआरि देहा फाहामनाय',
+  takenAtTime: '✓ जाबाय',
+  markTaken: 'जाबाय होनना सिन हो',
+  markNotTaken: 'जाथ’आखै',
+
+  // Cognitive Activity Engine
+  activitiesTitle: 'सानफ्रोमनि गोसोनि गेलेमु',
+  activitiesSubtitle: 'गोसोखांथि आरो रावखौ मोजां लाखिनो गेलेमु।',
+  startExercise: 'गेलेमु जागाय',
+  backToActivities: 'गेलेमु फारियाव थांफिन',
+  adaptedLevel: 'थाखो',
+  ofFive: '/ ५',
+  questionProgress: 'सोंथि',
+  ofTotal: '/',
+  scoreLabel: 'नम्बर:',
+  needHint: 'मदद नांगौ नामा?',
+  showClue: 'सिन दिन्थि',
+  clueOne: 'सिन १:',
+  clueTwo: 'सिन २:',
+  wellDone: 'साब्रां! फिननाया गेबें!',
+  splendidJob: 'जोबोर मोजां खामानि!',
+  remarkableObservation: 'मोजां नायबिजिरनाय!',
+  perfectSequencing: 'फारिआ गेबें जाबाय!',
+  splendidRecall: 'मोजां गोसोखांथि!',
+  takeYourTime: 'लारियै साननानै बुं, हस्थ-हस्थ खालामनांला।',
+  verifySequence: 'फारिखौ नाय',
+  nextPuzzle: 'उनावहाय गेले',
+  finishHome: 'गाहाय बिलाइयाव थां',
+  readyForQuestions: 'सोंथिनि थाखाय थियारि',
+  listenStory: 'स्नेहानि सल’ खोनासं',
+  pauseVoice: 'राव दोनथ’,',
+
+  // Activity Modules Titles & Descs
+  photoRecall: 'नखरनि फोटो सिनायनाय',
+  photoRecallDesc: 'मोजां मोननाय महर आरो जायगाफोरखौ गोसोखां',
+  photoQuestion: 'बे फोटोनि सुबुङा सोर?',
+  photoClueIntro: 'मोजां मोननाय महरखौ नाय आरो गोजाम समखौ गोसोखां।',
+  
+  objectRecognition: 'सानफ्रोमनि मुवा सिनायनाय',
+  objectRecognitionDesc: 'न’आव बाहायग्रा मुवाफोरखौ सिनाय',
+  objectQuestion: 'बे मुवानि मुंआ मा?',
+  categoryLabel: 'थाखो',
+
+  patternSequence: 'फारि बादियै साजायनाय',
+  patternSequenceDesc: 'फुंनि खामानिफोरखौ फारि बादियै साजाय',
+
+  storyRecall: 'बर’नि हारिमुवारि सल’ आरो गोसोखांथि',
+  storyRecallDesc: 'मोजां सल’ खोनासं आरो फिननाय हो',
+
+  routineRecall: 'सानफ्रोमनि सम आरो हुदा',
+  routineRecallDesc: 'साहा लोंनाय आरो सम गोसोखांथि',
+  routineQuestion: 'बे खामानिखौ नों मा समाव मावो?',
+
+  // Caregiver Portal
+  caregiverTitle: 'फाहामगिरि पोर्टल',
+  caregiverSubtitle: 'सांग्रां नायबिजिरनाय',
+  tabOverview: 'गासै नोजोर',
+  tabAnomalies: 'सोलायनाय',
+  tabMemoryBank: 'गोसोखांथि भान्दार',
+  tabTelemetry: 'तेलेमेत्रि',
+  vitalityCardTitle: '७-साननि गोसोनि गोहो',
+  latencyCardTitle: 'फिननायनि सम',
+  anomaliesCardTitle: 'सोलायनाय सिन',
+  sessionsCardTitle: 'गासै गेलेमु',
+  anomalyCalloutTitle: 'फाहामगिरिनि थि खालामनाय',
+  anomalyCalloutDesc: 'स्नेहाया ७ सान आरो उनाव सोलायनायखौसो नोजोर लाखियो।',
+  verifyActiveFlag: 'थि खालाम',
+
+  // Clinical Report
+  doctorReportTitle: 'डाक्टरनि रिपर्ट',
+  doctorReportSubtitle: 'डाक्टरनि नायबिजिरनायनि रिपर्ट',
+  printReport: 'प्रिन्ट / PDF',
+  clinicalNoticeHeader: 'सांग्रांथि फोरमायथि:',
+  clinicalNoticeBody: 'बेयो मोनसे नायबिजिरनायनि बिलाइयोल’।',
+
+  // Spoken feedback strings for TTS
+  voiceSpokenCorrect: 'जोबोर मोजां! नोंथांनि फिननाया गेबेंथार!',
+  voiceSpokenTryAgain: 'आरामै साननानै फिननाय होफिन।',
+  voiceSpokenClue: 'मोनसे सिन:',
+  voiceSpokenPerfectSequence: 'फारिआ जोबोर समायनायै साजायबाय!'
+};

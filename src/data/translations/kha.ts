@@ -1,0 +1,138 @@
+export const kha = {
+  // Brand & Header
+  appTitle: 'SNEHA',
+  appSubtitle: 'Ka Jingiarap ia ki Tymmen',
+  companionSubtitle: 'I paralok ba ieit jong phi ha man la ka sngi',
+  namaste: 'Khublei',
+  peacefulMorning: 'Khublei Step',
+  todayQuote: '"Ka jingphuh samrkhie jong phi ka wanrah jingsuk ha baroh. To ngin pynkynmaw ia ki por kiba sngewtynnad."',
+  editProfileMemories: 'Pynbeit Profile & Jingkynmaw',
+  talkToSneha: 'Iakren bad ka SNEHA',
+  tapAnytimeToSpeak: 'Khyndiat ban kren',
+  
+  // Vitality & Metrics
+  todayVitality: "Ka Bor Jingmut Mynta",
+  optimal: 'Bha Bha',
+  continuousPersonalization: 'Ka Jingkylla Katba Kum Phi',
+  adaptiveCycleDesc: 'Ka Jingtrei ba man ka sngi',
+  tryObserveLearnAdapt: 'Pyrshang → Peit → Nang → Kylla',
+  memoryBankSize: 'Ki Jingkynmaw',
+  facts: 'Tylli',
+  offlineKnowledgeGraph: 'Jingtip Offline',
+
+  // Navigation & Modes
+  highContrast: 'High Contrast',
+  patient: 'Tymmen',
+  caregiver: 'Nongsumar',
+  clinical: 'Doktor',
+  enterPin: 'Thep PIN',
+  pinDescription: 'Thep 4-digit PIN ban rung.',
+  defaultPinNote: 'Demo PIN: 1234',
+  cancel: 'Sangeh',
+  verify: 'Pynskhem',
+  incorrectPin: 'Bakla ka PIN.',
+
+  // Voice Companion
+  voiceTitle: 'Iakren bad ka SNEHA da ka Ktien',
+  voiceSubtitle: 'Kren ha ka ktien Khasi • Jingkynmaw kaba saphriang',
+  listeningVoice: '🎙️ Sngap ia ka jingkren jong phi...',
+  listeningDesc: 'Kren suki suki katba sngewbit',
+  snehaSpeaking: 'SNEHA ka dang kren',
+  listenResponse: 'Sngap ia ka jubab jong ka',
+  tapToSpeakBtn: 'Khyndiat ban iakren bad SNEHA',
+  orTapTopic: 'Lane jied na ki phang harum',
+  hearAloud: 'Sngap',
+  typePlaceholder: 'Thoh hangne...',
+  memoryUpdated: 'Jingkynmaw la pynthymmai:',
+  voiceClose: 'Khang',
+
+  // Contextual Reminders & Care
+  contextualTitle: 'Ki Por Kynmaw man la ka Sngi',
+  innovationBadge: 'Innovation #2',
+  contextualSubtitle: 'Pyniasoh ia ka sha, kper bad jingkynmaw',
+  recalledBadge: 'Kynmaw',
+  yourAnswer: 'Ka Jubab jong phi:',
+  verifiedMemory: '(La pynskhem na Memory Bank)',
+  medicationsTitle: 'Dawai & Jingpynkynmaw',
+  medicationsSubtitle: 'Jingsumar ba khlaiñ • Em lah ban bakla',
+  strictIndependence: 'Jingsumar ba kyrpang',
+  takenAtTime: '✓ Dih la',
+  markTaken: 'Dih la ka dawai',
+  markNotTaken: 'Pat dih',
+
+  // Cognitive Activity Engine
+  activitiesTitle: 'Ki Jingialehkai Pynkynmaw Jingmut',
+  activitiesSubtitle: 'Ki jingialehkai ban pynsngewbha bad pynkynmaw ia ka bor jingmut.',
+  startExercise: 'Sdang Jingialehkai',
+  backToActivities: 'Phai biang sha ki Jingialehkai',
+  adaptedLevel: 'Kyrdan',
+  ofFive: '/ 5',
+  questionProgress: 'Jingkylli',
+  ofTotal: '/',
+  scoreLabel: 'Nombor:',
+  needHint: 'Donkam jingiarap?',
+  showClue: 'Pyni Clue',
+  clueOne: 'Clue 1:',
+  clueTwo: 'Clue 2:',
+  wellDone: 'Bha palat! Jubab ba dei!',
+  splendidJob: 'Kam ba bha!',
+  remarkableObservation: 'Jingpeit ba thikna!',
+  perfectSequencing: 'Kaba beit bha ka jingbuh ryntih!',
+  splendidRecall: 'Kaba sngewtynnad ka jingkynmaw!',
+  takeYourTime: 'Kren suki suki, ym don ba pynstet.',
+  verifySequence: 'Peit ia ka Jingbuh Ryntih',
+  nextPuzzle: 'Jingialehkai ba bud',
+  finishHome: 'Phai sha Khmat',
+  readyForQuestions: 'La kloi ban jubab',
+  listenStory: 'Sngap ia ka Puriskam',
+  pauseVoice: 'Pynsangeh Ktien',
+
+  // Activity Modules Titles & Descs
+  photoRecall: 'Ithuh Dur Kynmaw',
+  photoRecallDesc: 'Kynmaw ia ki paralok bad ki ba-haiing',
+  photoQuestion: 'U/Ka dei mano ine ha ka dur?',
+  photoClueIntro: 'Peit ia ka khmat bad kynmaw ia ki por ba kmen.',
+  
+  objectRecognition: 'Ithuh ia ki Mar ha Iing',
+  objectRecognitionDesc: 'Ithuh ia ki tiar ba pyndonkam man la ka sngi',
+  objectQuestion: 'Kaei ka kyrteng jong kane ka tiar?',
+  categoryLabel: 'Jait',
+
+  patternSequence: 'Buh Ryntih ia ki Kam',
+  patternSequenceDesc: 'Buh katkum ka por step man la ka sngi',
+
+  storyRecall: 'Puriskam Khasi & Jingkynmaw',
+  storyRecallDesc: 'Sngap ia ka puriskam bad jubab ia ki jingkylli',
+
+  routineRecall: 'Ka Por & Rukom Im',
+  routineRecallDesc: 'Kynmaw ia ka por dih sha bad leit shang',
+  routineQuestion: 'Ha kano ka por phi ju leh ia kane?',
+
+  // Caregiver Portal
+  caregiverTitle: 'Portal Nongsumar',
+  caregiverSubtitle: 'Jingpeit bniah',
+  tabOverview: 'Ka Jingpeit Baroh',
+  tabAnomalies: 'Jingkylla',
+  tabMemoryBank: 'Memory Bank',
+  tabTelemetry: 'Telemetry',
+  vitalityCardTitle: '7-Sngi Bor Jingmut',
+  latencyCardTitle: 'Por Jubab',
+  anomaliesCardTitle: 'Dak Jingkylla',
+  sessionsCardTitle: 'Jingialehkai Baroh',
+  anomalyCalloutTitle: 'Rukom Peit Nongsumar',
+  anomalyCalloutDesc: 'SNEHA ka peit tang ia ki jingkylla ba neh palat 7 sngi.',
+  verifyActiveFlag: 'Pynskhem',
+
+  // Clinical Report
+  doctorReportTitle: 'Ka Kaiphod Doktor',
+  doctorReportSubtitle: 'Kaiphod na ka bynta ki Doktor',
+  printReport: 'Print / PDF',
+  clinicalNoticeHeader: 'Notice:',
+  clinicalNoticeBody: 'Kane ka dei tang ka observational report.',
+
+  // Spoken feedback strings for TTS
+  voiceSpokenCorrect: 'Bha palat! Ka jubab jong phi ka dei kaba shisha!',
+  voiceSpokenTryAgain: 'Pyrshang biang suki suki.',
+  voiceSpokenClue: 'Kane ka dei ka clue:',
+  voiceSpokenPerfectSequence: 'Ryntih bha ka jingbuh jong phi!'
+};

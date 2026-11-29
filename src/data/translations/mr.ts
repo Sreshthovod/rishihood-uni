@@ -1,0 +1,138 @@
+export const mr = {
+  // Brand & Header
+  appTitle: 'स्नेहा',
+  appSubtitle: 'कॉग्निटिव्ह केअर',
+  companionSubtitle: 'आपली आपुलकीची आणि प्रेमळ स्मृती सोबती',
+  namaste: 'नमस्कार',
+  peacefulMorning: 'शांत आणि प्रसन्न सकाळ',
+  todayQuote: '"तुमचे हास्य सर्वांना समाधान देते. चला, जुन्या आठवणी ताज्या करूया आणि काही छान क्षण घालवूया."',
+  editProfileMemories: 'माहिती व आठवणी बदला',
+  talkToSneha: 'स्नेहाशी बोला',
+  tapAnytimeToSpeak: 'सहजपणे बोलण्यासाठी कधीही दाबा',
+  
+  // Vitality & Metrics
+  todayVitality: 'आजचा मानसिक उत्साह',
+  optimal: 'उत्कृष्ट',
+  continuousPersonalization: 'अनुकूलन पद्धती',
+  adaptiveCycleDesc: 'सक्रिय चक्र',
+  tryObserveLearnAdapt: 'प्रयत्न → निरीक्षण → शिकणे → अनुकूलन',
+  memoryBankSize: 'स्मृती बँक क्षमता',
+  facts: 'गोष्टी',
+  offlineKnowledgeGraph: 'सुरक्षित ऑफलाइन माहिती',
+
+  // Navigation & Modes
+  highContrast: 'हाय कॉन्ट्रास्ट',
+  patient: 'रुग्ण मोड',
+  caregiver: 'काळजीवाहू',
+  clinical: 'क्लिनिकल अहवाल',
+  enterPin: 'सुरक्षा पिन टाका',
+  pinDescription: 'क्लिनिकल माहिती पाहण्यासाठी ४ अंकी पिन टाका.',
+  defaultPinNote: 'डिफॉल्ट पिन: 1234',
+  cancel: 'रद्द करा',
+  verify: 'तपासा',
+  incorrectPin: 'चुकीचा पिन. (डिफॉल्ट पिन: 1234)',
+
+  // Voice Companion
+  voiceTitle: 'स्नेहाशी थेट संवाद',
+  voiceSubtitle: 'मराठीत संवाद • स्मृती बँक सक्रिय',
+  listeningVoice: '🎙️ मी आपले बोलणे ऐकत आहे...',
+  listeningDesc: 'शांतपणे आणि आपल्या नेहमीच्या गतीने बोला',
+  snehaSpeaking: 'स्नेहा आपल्याशी बोलत आहे',
+  listenResponse: 'स्नेहाचे उत्तर ऐका',
+  tapToSpeakBtn: 'स्नेहाशी बोलण्यासाठी येथे दाबा',
+  orTapTopic: 'किंवा खालीलपैकी एका विषयावर स्पर्श करा',
+  hearAloud: 'ऐका',
+  typePlaceholder: 'किंवा बोलण्यासाठी येथे लिहा...',
+  memoryUpdated: 'स्मृती बँक अद्ययावत झाली:',
+  voiceClose: 'संवाद बंद करा',
+
+  // Contextual Reminders & Care
+  contextualTitle: 'दैनिक आठवणी आणि काळजी',
+  innovationBadge: 'नाविन्यता #२',
+  contextualSubtitle: 'चहा, तुळस आणि कौटुंबिक आठवणींशी जोडलेले सुखद क्षण',
+  recalledBadge: 'आठवले',
+  yourAnswer: 'आपले उत्तर:',
+  verifiedMemory: '(स्मृती बँकेद्वारे तपासलेले)',
+  medicationsTitle: 'स्वतंत्र औषध आठवण',
+  medicationsSubtitle: 'सुरक्षित आरोग्य सूचना • खेळांवर अवलंबून नाही',
+  strictIndependence: 'पूर्णपणे स्वतंत्र वैद्यकीय सूचना',
+  takenAtTime: '✓ औषध घेतले:',
+  markTaken: 'घेतले',
+  markNotTaken: 'अजून नाही घेतले',
+
+  // Cognitive Activity Engine
+  activitiesTitle: 'दैनंदिन स्मृती व्यायाम',
+  activitiesSubtitle: 'स्मरणशक्ती, भाषा आणि कामांचा क्रम ताजा ठेवण्यासाठी सोपे व आनंददायी व्यायाम.',
+  startExercise: 'सुरू करा',
+  backToActivities: 'यादीवर परत जा',
+  adaptedLevel: 'अनुकूलित पातळी',
+  ofFive: 'पैकी ५',
+  questionProgress: 'प्रश्न',
+  ofTotal: 'पैकी',
+  scoreLabel: 'गुण:',
+  needHint: 'मदत हवी आहे का?',
+  showClue: 'इशारा दाखवा',
+  clueOne: 'इशारा १:',
+  clueTwo: 'इशारा २:',
+  wellDone: 'छान! खूप उत्तम केले!',
+  splendidJob: 'उत्कृष्ट प्रयत्न',
+  remarkableObservation: 'अचूक निरीक्षण!',
+  perfectSequencing: 'उत्तम क्रमवारी!',
+  splendidRecall: 'छान आठवले!',
+  takeYourTime: 'शांतपणे विचार करा, घाई नाही.',
+  verifySequence: 'क्रम तपासा',
+  nextPuzzle: 'पुढचा व्यायाम',
+  finishHome: 'मुख्य पानावर जा',
+  readyForQuestions: 'प्रश्नांसाठी तयार आहात',
+  listenStory: 'स्नेहाच्या आवाजात गोष्ट ऐका',
+  pauseVoice: 'आवाज थांबवा',
+
+  // Activity Modules Titles & Descs
+  photoRecall: 'छायाचित्र स्मरण',
+  photoRecallDesc: 'आपल्यांची छायाचित्रे आणि जुन्या आठवणी ओळखा',
+  photoQuestion: 'छायाचित्रातील ही प्रिय व्यक्ती कोण आहे?',
+  photoClueIntro: 'चेहरा लक्षपूर्वक पहा आणि त्यांच्यासोबतच्या गोड आठवणी आठवा.',
+  
+  objectRecognition: 'वस्तू ओळख',
+  objectRecognitionDesc: 'रोजच्या वापरातील वस्तू सोप्या संकेतांनी ओळखा',
+  objectQuestion: 'या वस्तूचे नाव सांगू शकाल का?',
+  categoryLabel: 'वर्ग',
+
+  patternSequence: 'क्रम आणि मांडणी',
+  patternSequenceDesc: 'दैनंदिन कामे योग्य क्रमाने लावा',
+
+  storyRecall: 'कथा स्मरण',
+  storyRecallDesc: 'गोष्ट ऐका आणि महत्त्वाचे मुद्दे आठवा',
+
+  routineRecall: 'दिनचर्या स्मरण',
+  routineRecallDesc: 'आपल्या नेहमीच्या सवयी आठवा',
+  routineQuestion: 'साधारणपणे आपण हे काम कोणत्या वेळी करता?',
+
+  // Caregiver Portal
+  caregiverTitle: 'मॉड्यूल ९ • काळजीवाहू देखरेख आणि पडताळणी',
+  caregiverSubtitle: 'सक्रिय देखरेख',
+  tabOverview: 'मानसिक उत्साह आढावा',
+  tabAnomalies: 'दीर्घकालीन बदल',
+  tabMemoryBank: 'स्मृती बँक संग्रह',
+  tabTelemetry: 'दैनंदिन माहिती व अनुकूलन',
+  vitalityCardTitle: '७ दिवसांचा मानसिक उत्साह',
+  latencyCardTitle: 'प्रतिक्रियेची सरासरी वेळ',
+  anomaliesCardTitle: 'तपासण्याजोगे बदल',
+  sessionsCardTitle: 'पूर्ण झालेले सत्र',
+  anomalyCalloutTitle: 'काळजीवाहू पडताळणी तत्त्व',
+  anomalyCalloutDesc: 'स्नेहा केवळ ७ किंवा अधिक दिवस टिकणाऱ्या बदलांनाच गांभीर्याने घेते. एका दिवसाच्या थकव्याला आजार मानले जात नाही.',
+  verifyActiveFlag: 'बदलाची खात्री करा',
+
+  // Clinical Report
+  doctorReportTitle: 'मॉड्यूल १० • डॉक्टर क्लिनिकल अहवाल',
+  doctorReportSubtitle: 'डॉक्टरांच्या तपासणीसाठी संरचित अहवाल • प्रिंट किंवा पीडीएफसाठी योग्य',
+  printReport: 'प्रिंट / पीडीएफ जतन करा',
+  clinicalNoticeHeader: 'क्लिनिकल सूचना व गैर-निदान अस्वीकरण:',
+  clinicalNoticeBody: 'हा अहवाल केवळ दैनंदिन निरीक्षणे व स्मृती नोंदींचा सारांश आहे. हे अल्झायमर किंवा डिमेंशियाचे अंतिम वैद्यकीय निदान नाही.',
+
+  // Spoken feedback strings for TTS
+  voiceSpokenCorrect: 'छान! आपले उत्तर अगदी बरोबर आहे.',
+  voiceSpokenTryAgain: 'काही हरकत नाही, शांतपणे पुन्हा विचार करा.',
+  voiceSpokenClue: 'आपल्यासाठी एक सोपा इशारा:',
+  voiceSpokenPerfectSequence: 'उत्तम! सर्व कामे अगदी योग्य क्रमाने लावली आहेत.'
+};

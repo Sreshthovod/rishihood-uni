@@ -1,0 +1,138 @@
+export const en = {
+  // Brand & Header
+  appTitle: 'SNEHA',
+  appSubtitle: 'Cognitive Care',
+  companionSubtitle: 'Your affectionate daily memory companion',
+  namaste: 'Namaste',
+  peacefulMorning: 'Peaceful Morning',
+  todayQuote: '"Your smile brings calmness to everyone around you. Let us spend a few pleasant moments reminiscing and exercising our mind."',
+  editProfileMemories: 'Edit Profile & Memories',
+  talkToSneha: 'Talk to SNEHA',
+  tapAnytimeToSpeak: 'Tap anytime to speak naturally',
+  
+  // Vitality & Metrics
+  todayVitality: "Today's Cognitive Vitality",
+  optimal: 'Optimal',
+  continuousPersonalization: 'Continuous Personalization',
+  adaptiveCycleDesc: 'Active Adaptive Cycle',
+  tryObserveLearnAdapt: 'Try → Observe → Learn → Adapt',
+  memoryBankSize: 'Memory Bank Size',
+  facts: 'Facts',
+  offlineKnowledgeGraph: 'Offline Knowledge Graph',
+
+  // Navigation & Modes
+  highContrast: 'High Contrast',
+  patient: 'Patient',
+  caregiver: 'Caregiver',
+  clinical: 'Clinical',
+  enterPin: 'Caregiver / Doctor Security PIN',
+  pinDescription: 'Please enter the 4-digit security PIN to access administrative clinical analytics.',
+  defaultPinNote: 'Default demonstration PIN: 1234',
+  cancel: 'Cancel',
+  verify: 'Verify',
+  incorrectPin: 'Incorrect PIN. (Default demo PIN is 1234)',
+
+  // Voice Companion
+  voiceTitle: 'Two-Way Voice with SNEHA',
+  voiceSubtitle: 'Speaks in English • Memory Bank Active',
+  listeningVoice: '🎙️ Listening to your voice...',
+  listeningDesc: 'Speak naturally at your own comfortable pace',
+  snehaSpeaking: 'SNEHA is speaking to you',
+  listenResponse: 'Listen to her soothing response',
+  tapToSpeakBtn: 'Tap Here to Speak with SNEHA',
+  orTapTopic: 'Or tap any quick conversation topic below',
+  hearAloud: 'Hear Aloud',
+  typePlaceholder: 'Or type here to converse with SNEHA...',
+  memoryUpdated: 'Memory Bank Updated:',
+  voiceClose: 'Close voice dialog',
+
+  // Contextual Reminders & Care
+  contextualTitle: 'Real-Life Contextual Cognitive Moments',
+  innovationBadge: 'Innovation #2',
+  contextualSubtitle: 'Connecting daily events (tea, garden, daughter’s call) with gentle memory prompts',
+  recalledBadge: 'Recalled',
+  yourAnswer: 'Your Answer:',
+  verifiedMemory: '(Verified against Memory Bank)',
+  medicationsTitle: 'Independent Medication & Care Reminders',
+  medicationsSubtitle: 'Guaranteed safety alerts • Never delayed or blocked by cognitive games',
+  strictIndependence: 'Strict Clinical Independence',
+  takenAtTime: '✓ Taken at',
+  markTaken: 'Mark as taken',
+  markNotTaken: 'Mark as not taken',
+
+  // Cognitive Activity Engine
+  activitiesTitle: 'Daily Cognitive Activities',
+  activitiesSubtitle: 'Carefully crafted exercises that gently stimulate memories, language, and everyday sequencing.',
+  startExercise: 'Start Exercise',
+  backToActivities: 'Back to Activity List',
+  adaptedLevel: 'Adapted Level',
+  ofFive: 'of 5',
+  questionProgress: 'Question',
+  ofTotal: 'of',
+  scoreLabel: 'Score:',
+  needHint: 'Need a gentle hint?',
+  showClue: 'Show Clue',
+  clueOne: 'Clue 1:',
+  clueTwo: 'Clue 2:',
+  wellDone: 'Wonderful! Very well done!',
+  splendidJob: 'Splendid Job',
+  remarkableObservation: 'Remarkable Observation!',
+  perfectSequencing: 'Perfect sequencing! All steps are in harmonious order.',
+  splendidRecall: 'Splendid Temporal Recall!',
+  takeYourTime: 'Take your time, there is no hurry at all.',
+  verifySequence: 'Verify Step Sequence',
+  nextPuzzle: 'Next Routine Puzzle',
+  finishHome: 'Back to Home',
+  readyForQuestions: 'Ready for Recall Questions',
+  listenStory: 'Listen to SNEHA Read Story',
+  pauseVoice: 'Pause SNEHA’s Voice',
+
+  // Activity Modules Titles & Descs
+  photoRecall: 'Photo Recall',
+  photoRecallDesc: 'Remember familiar faces and cherished places',
+  photoQuestion: 'Who is this beloved person in the photo?',
+  photoClueIntro: 'Look closely at the familiar expression. Think about the sweet memories you share together.',
+  
+  objectRecognition: 'Object Recognition',
+  objectRecognitionDesc: 'Identify daily items with gentle hints',
+  objectQuestion: 'Can you name this cherished household object?',
+  categoryLabel: 'Category',
+
+  patternSequence: 'Pattern & Sequence',
+  patternSequenceDesc: 'Arrange steps in daily chronological order',
+
+  storyRecall: 'Cultural Story Recall',
+  storyRecallDesc: 'Listen to a warm tale & recall key moments',
+
+  routineRecall: 'Daily Routine Recall',
+  routineRecallDesc: 'Reflect on your personal schedule',
+  routineQuestion: 'At what time do you usually do this?',
+
+  // Caregiver Portal
+  caregiverTitle: 'Module 9 • Caregiver Oversight & Anomaly Verification',
+  caregiverSubtitle: 'Active Monitoring',
+  tabOverview: 'Executive Vitality Overview',
+  tabAnomalies: 'Persistent Anomalies',
+  tabMemoryBank: 'Memory Bank Store',
+  tabTelemetry: 'Raw Telemetry & Adaptive Cycle',
+  vitalityCardTitle: '7-Day Cognitive Vitality',
+  latencyCardTitle: 'Average Response Latency',
+  anomaliesCardTitle: 'Flagged Longitudinal Shifts',
+  sessionsCardTitle: 'Total Recorded Sessions',
+  anomalyCalloutTitle: 'Caregiver Verification Principle',
+  anomalyCalloutDesc: 'SNEHA only flags persistent multi-day changes (≥ 7 consecutive days). A single low score from temporary tiredness is never treated as cognitive deterioration.',
+  verifyActiveFlag: 'Verify Active Flag',
+
+  // Clinical Report
+  doctorReportTitle: 'Module 10 • Longitudinal Trend & Clinical Doctor Report',
+  doctorReportSubtitle: 'Clinical evaluation report for neurologists and geriatricians • Formatted for physical print / PDF export',
+  printReport: 'Print / Save PDF',
+  clinicalNoticeHeader: 'Clinical Use Notice & Non-Diagnostic Disclaimer:',
+  clinicalNoticeBody: 'This structured longitudinal summary compiles repeated daily ecological performance (accuracy, response latency, attempt counts, and memory retrieval) along with caregiver observations recorded during natural interactions. This report does not provide, and does not claim to provide, a medical diagnosis of Alzheimer’s disease, Mild Cognitive Impairment (MCI), or dementia. It is furnished exclusively as supplementary observational data to assist qualified clinical professionals in holistic evaluation.',
+
+  // Spoken feedback strings for TTS
+  voiceSpokenCorrect: 'Wonderful! Very well done!',
+  voiceSpokenTryAgain: 'Take your time, breathe gently and look again.',
+  voiceSpokenClue: 'Here is a gentle clue:',
+  voiceSpokenPerfectSequence: 'Outstanding! The sequence is perfectly aligned.'
+};

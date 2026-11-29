@@ -1,0 +1,138 @@
+export const bn = {
+  // Brand & Header
+  appTitle: 'স্নেহা',
+  appSubtitle: 'কগনিটিভ কেয়ার',
+  companionSubtitle: 'আপনার পরম স্নেহশীল স্মৃতি সাথী',
+  namaste: 'নমস্কার',
+  peacefulMorning: 'শান্ত ও সুন্দর সকাল',
+  todayQuote: '"আপনার মিষ্টি হাসি সবার মনে শান্তি আনে। আসুন পুরনো সুখের স্মৃতি মনে করে কিছুটা সময় কাটাই।"',
+  editProfileMemories: 'প্রোফাইল ও স্মৃতি বদলান',
+  talkToSneha: 'স্নেহার সাথে কথা বলুন',
+  tapAnytimeToSpeak: 'কথা বলার জন্য যেকোনো সময় স্পর্শ করুন',
+  
+  // Vitality & Metrics
+  todayVitality: 'আজকের মানসিক সজীবতা',
+  optimal: 'চমৎকার',
+  continuousPersonalization: 'স্বয়ংক্রিয় অভিযোজন পদ্ধতি',
+  adaptiveCycleDesc: 'সক্রিয় পর্যবেক্ষণ চক্র',
+  tryObserveLearnAdapt: 'প্রয়াস → পর্যবেক্ষণ → শিক্ষা → অভিযোজন',
+  memoryBankSize: 'স্মৃতি ভাণ্ডারের আকার',
+  facts: 'তথ্য',
+  offlineKnowledgeGraph: 'অফলাইন সুরক্ষিত ডেটা',
+
+  // Navigation & Modes
+  highContrast: 'উচ্চ বৈসাদৃশ্য',
+  patient: 'রোগীর মোড',
+  caregiver: 'তত্ত্বাবধায়ক',
+  clinical: 'ডাক্তারি রিপোর্ট',
+  enterPin: 'সুরক্ষা পিন দিন',
+  pinDescription: 'ক্লিনিকাল ডেটা দেখতে ৪ সংখ্যার পিন দিন।',
+  defaultPinNote: 'নমুনা পিন: 1234',
+  cancel: 'বাতিল',
+  verify: 'যাচাই করুন',
+  incorrectPin: 'ভুল পিন নম্বর। (নমুনা পিন: 1234)',
+
+  // Voice Companion
+  voiceTitle: 'স্নেহার সাথে কথোপকথন',
+  voiceSubtitle: 'বাংলায় কথা বলুন • স্মৃতি ভাণ্ডার সক্রিয়',
+  listeningVoice: '🎙️ আপনার কথা শুনছি...',
+  listeningDesc: 'ধীরেসুস্থে ও স্বাভাবিকভাবে বলুন',
+  snehaSpeaking: 'স্নেহা আপনার সাথে কথা বলছে',
+  listenResponse: 'স্নেহার মিষ্টি উত্তর শুনুন',
+  tapToSpeakBtn: 'কথা বলতে এখানে স্পর্শ করুন',
+  orTapTopic: 'অথবা নিচের কোনো বিষয়ে চাপ দিন',
+  hearAloud: 'শব্দে শুনুন',
+  typePlaceholder: 'অথবা কথা বলতে এখানে লিখুন...',
+  memoryUpdated: 'স্মৃতি ভাণ্ডার আপডেট হয়েছে:',
+  voiceClose: 'কথোপকথন বন্ধ করুন',
+
+  // Contextual Reminders & Care
+  contextualTitle: 'বাস্তব জীবনের স্মৃতি ও যত্ন',
+  innovationBadge: 'উদ্ভাবন #২',
+  contextualSubtitle: 'চা, বাগান আর পরিবারের মিষ্টি স্মৃতির সাথে স্মরণীয় সংযোগ',
+  recalledBadge: 'মনে পড়েছে',
+  yourAnswer: 'আপনার উত্তর:',
+  verifiedMemory: '(স্মৃতি ভাণ্ডার দ্বারা যাচাইকৃত)',
+  medicationsTitle: 'স্বাধীন ওষুধ অনুস্মারক',
+  medicationsSubtitle: 'সুরক্ষিত স্বাস্থ্য বার্তা • কোনো খেলা বা কুইজে বাধাপ্রাপ্ত নয়',
+  strictIndependence: 'সম্পূর্ণ স্বাধীন চিকিৎসা সতর্কতা',
+  takenAtTime: '✓ ওষুধ নেওয়া হয়েছে:',
+  markTaken: 'ওষুধ খেয়েছি',
+  markNotTaken: 'এখনও খাইনি',
+
+  // Cognitive Activity Engine
+  activitiesTitle: 'দৈনিক স্মৃতি অনুশীলন',
+  activitiesSubtitle: 'স্মৃতি, ভাষা ও দৈনন্দিন অভ্যাস সতেজ রাখার জন্য সহজ ও আনন্দময় অনুশীলন।',
+  startExercise: 'শুরু করুন',
+  backToActivities: 'অনুশীলন তালিকায় ফিরুন',
+  adaptedLevel: 'উপযোগী স্তর',
+  ofFive: 'এর মধ্যে ৫',
+  questionProgress: 'প্রশ্ন',
+  ofTotal: 'মোট',
+  scoreLabel: 'স্কোর:',
+  needHint: 'ইঙ্গিত চান?',
+  showClue: 'ইঙ্গিত দেখুন',
+  clueOne: 'ইঙ্গিত ১:',
+  clueTwo: 'ইঙ্গিত ২:',
+  wellDone: 'দারুণ! খুব সুন্দর করেছেন!',
+  splendidJob: 'অসাধারণ চেষ্টা',
+  remarkableObservation: 'চমৎকার পর্যবেক্ষণ!',
+  perfectSequencing: 'একদম সঠিক ক্রমবিন্যাস!',
+  splendidRecall: 'খুব সুন্দর স্মরণশক্তি!',
+  takeYourTime: 'ধীরে সুস্থে ভাবুন, কোনো তাড়াহুড়ো নেই।',
+  verifySequence: 'ক্রম যাচাই করুন',
+  nextPuzzle: 'পরবর্তী অনুশীলন',
+  finishHome: 'মূল পাতায় ফিরুন',
+  readyForQuestions: 'প্রশ্নের জন্য প্রস্তুত',
+  listenStory: 'স্নেহার মুখে গল্প শুনুন',
+  pauseVoice: 'শব্দ থামান',
+
+  // Activity Modules Titles & Descs
+  photoRecall: 'ছবি চেনা',
+  photoRecallDesc: 'প্রিয়জন ও স্মৃতিময় স্থান স্মরণ করুন',
+  photoQuestion: 'ছবির এই প্রিয় মানুষটি কে?',
+  photoClueIntro: 'মুখটি ভালো করে দেখে পুরনো মিষ্টি স্মৃতির কথা ভাবুন।',
+  
+  objectRecognition: 'বস্তু সনাক্তকরণ',
+  objectRecognitionDesc: 'নিত্যপ্রয়োজনীয় জিনিস সহজ ইঙ্গিতে চিনুন',
+  objectQuestion: 'এই জিনিসটির নাম বলতে পারবেন?',
+  categoryLabel: 'বিভাগ',
+
+  patternSequence: 'ধারাবাহিক ক্রম',
+  patternSequenceDesc: 'কাজের সঠিক ক্রম সাজান',
+
+  storyRecall: 'গল্প স্মরণ',
+  storyRecallDesc: 'সুন্দর গল্প শুনুন ও মনে রাখুন',
+
+  routineRecall: 'রুটিন স্মরণ',
+  routineRecallDesc: 'দৈনিক সময়সূচি স্মরণ করুন',
+  routineQuestion: 'সাধারণত আপনি এই কাজটি কখন করেন?',
+
+  // Caregiver Portal
+  caregiverTitle: 'মডিউল ৯ • তত্ত্বাবধায়ক পর্যবেক্ষণ ও যাচাই',
+  caregiverSubtitle: 'সক্রিয় পর্যবেক্ষণ',
+  tabOverview: 'মানসিক সজীবতা পর্যালোচনা',
+  tabAnomalies: 'ধারাবাহিক পরিবর্তন',
+  tabMemoryBank: 'স্মৃতি ভাণ্ডার',
+  tabTelemetry: 'দৈনিক তথ্য ও অভিযোজন চক্র',
+  vitalityCardTitle: '৭ দিনের মানসিক সজীবতা',
+  latencyCardTitle: 'উত্তরের গড় সময়',
+  anomaliesCardTitle: 'যাচাইযোগ্য পরিবর্তন',
+  sessionsCardTitle: 'সম্পূর্ণ সেশন',
+  anomalyCalloutTitle: 'তত্ত্বাবধায়ক যাচাই নীতি',
+  anomalyCalloutDesc: 'স্নেহা কেবল ৭ বা তার বেশি দিনের স্থায়ী পরিবর্তনকেই গুরুত্ব দেয়। এক দিনের ক্লান্তিকে রোগ বলে গণ্য করা হয় না।',
+  verifyActiveFlag: 'পরিবর্তন নিশ্চিত করুন',
+
+  // Clinical Report
+  doctorReportTitle: 'মডিউল ১০ • ডাক্তার ক্লিনিকাল রিপোর্ট',
+  doctorReportSubtitle: 'ডাক্তারদের পর্যালোচনার জন্য সাজানো রিপোর্ট • প্রিন্ট বা পিডিএফের উপযোগী',
+  printReport: 'প্রিন্ট / পিডিএফ সেভ',
+  clinicalNoticeHeader: 'ক্লিনিকাল ব্যবহারের বিজ্ঞপ্তি ও অস্বীকৃতি:',
+  clinicalNoticeBody: 'এই রিপোর্টটি কেবল দৈনন্দিন কার্যক্ষমতা ও স্মৃতির পর্যবেক্ষণের সারাংশ। এটি অ্যালঝাইমার বা ডিমেনশিয়ার কোনো চূড়ান্ত চিকিৎসা রোগনির্ণয় নয়।',
+
+  // Spoken feedback strings for TTS
+  voiceSpokenCorrect: 'দারুণ! আপনার উত্তর একদম সঠিক হয়েছে।',
+  voiceSpokenTryAgain: 'কোনো ব্যাপার না, শান্ত হয়ে আরেকবার ভাবুন।',
+  voiceSpokenClue: 'এখানে একটি সহজ ইঙ্গিত রয়েছে:',
+  voiceSpokenPerfectSequence: 'চমৎকার! সব ধাপ সঠিক ক্রমে সাজানো হয়েছে।'
+};

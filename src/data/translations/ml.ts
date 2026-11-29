@@ -1,0 +1,138 @@
+export const ml = {
+  // Brand & Header
+  appTitle: 'സ്നേഹ',
+  appSubtitle: 'കോഗ്നിറ്റീവ് കെയർ',
+  companionSubtitle: 'നിങ്ങളുടെ പ്രിയപ്പെട്ട ഓർമ്മക്കൂട്ടുകാരി',
+  namaste: 'നമസ്കാരം',
+  peacefulMorning: 'ശാന്തമായ പ്രഭാതം',
+  todayQuote: '"നിങ്ങളുടെ പുഞ്ചിരി എല്ലാവർക്കും സമാധാനം നൽകുന്നു. വരൂ, നമുക്ക് പഴയ നല്ല ഓർമ്മകൾ പങ്കുവെക്കാം."',
+  editProfileMemories: 'വിവരങ്ങളും ഓർമ്മകളും മാറ്റുക',
+  talkToSneha: 'സ്നേഹയോട് സംസാരിക്കൂ',
+  tapAnytimeToSpeak: 'സംസാരിക്കാൻ എപ്പോഴും തൊടാം',
+  
+  // Vitality & Metrics
+  todayVitality: 'ഇന്നത്തെ ഉന്മേഷം',
+  optimal: 'മികച്ചത്',
+  continuousPersonalization: 'തുടർച്ചയായ പഠനം',
+  adaptiveCycleDesc: 'സജീവ നിരീക്ഷണം',
+  tryObserveLearnAdapt: 'ശ്രമം → നിരീക്ഷണം → പഠനം → മാറ്റം',
+  memoryBankSize: 'ഓർമ്മ ശേഖരം',
+  facts: 'വിവരങ്ങൾ',
+  offlineKnowledgeGraph: 'ഓഫ്‌ലൈൻ സുരക്ഷിത വിവരങ്ങൾ',
+
+  // Navigation & Modes
+  highContrast: 'ഹൈ കോൺട്രാസ്റ്റ്',
+  patient: 'മുതിർന്നവർക്കുള്ള മോഡ്',
+  caregiver: 'കെയർഗിവർ',
+  clinical: 'ഡോക്ടർ റിപ്പോർട്ട്',
+  enterPin: 'പിൻ നൽകുക',
+  pinDescription: 'മെഡിക്കൽ വിവരങ്ങൾ കാണാൻ 4 അക്ക പിൻ നൽകുക.',
+  defaultPinNote: 'മാതൃകാ പിൻ: 1234',
+  cancel: 'റദ്ദാക്കുക',
+  verify: 'സ്ഥിരീകരിക്കുക',
+  incorrectPin: 'തെറ്റായ പിൻ. (മാതൃകാ പിൻ: 1234)',
+
+  // Voice Companion
+  voiceTitle: 'സ്നേഹയുമായുള്ള സംഭാഷണം',
+  voiceSubtitle: 'മലയാളത്തിൽ സംസാരിക്കൂ • ഓർമ്മക്കൂട്ടുകാരി സജീവം',
+  listeningVoice: '🎙️ ഞാൻ ശ്രദ്ധയോടെ കേൾക്കുന്നു...',
+  listeningDesc: 'പതുക്കെയും സ്വാഭാവികമായും പറയൂ',
+  snehaSpeaking: 'സ്നേഹ സംസാരിക്കുന്നു',
+  listenResponse: 'സ്നേഹയുടെ മറുപടി കേൾക്കുക',
+  tapToSpeakBtn: 'സ്നേഹയോട് സംസാരിക്കാൻ ഇവിടെ തൊടുക',
+  orTapTopic: 'അല്ലെങ്കിൽ താഴെയുള്ള വിഷയങ്ങളിൽ ഒന്ന് തൊടുക',
+  hearAloud: 'കേൾക്കുക',
+  typePlaceholder: 'അല്ലെങ്കിൽ സംസാരിക്കാൻ ഇവിടെ എഴുതുക...',
+  memoryUpdated: 'ഓർമ്മ ശേഖരം പുതുക്കി:',
+  voiceClose: 'സംഭാഷണം നിർത്തുക',
+
+  // Contextual Reminders & Care
+  contextualTitle: 'ജീവിതാനുഭവങ്ങളും ഓർമ്മകളും',
+  innovationBadge: 'നവീനത #2',
+  contextualSubtitle: 'ചായ, പൂന്തോട്ടം, കുടുംബാംഗങ്ങളുടെ ഓർമ്മകൾ ചേർത്തുവെക്കുന്ന നിമിഷങ്ങൾ',
+  recalledBadge: 'ഓർത്തെടുത്തു',
+  yourAnswer: 'നിങ്ങളുടെ ഉത്തരം:',
+  verifiedMemory: '(ഓർമ്മ ശേഖരത്തിൽ നിന്ന് സ്ഥിരീകരിച്ചത്)',
+  medicationsTitle: 'മരുന്ന് ഓർമ്മപ്പെടുത്തലുകൾ',
+  medicationsSubtitle: 'സുരക്ഷിത ആരോഗ്യ മുന്നറിയിപ്പ് • കളികളിൽ തടസ്സപ്പെടില്ല',
+  strictIndependence: 'പൂർണ്ണ സ്വതന്ത്ര ആരോഗ്യ സുരക്ഷ',
+  takenAtTime: '✓ മരുന്ന് കഴിച്ച സമയം:',
+  markTaken: 'കഴിച്ചു',
+  markNotTaken: 'കഴിച്ചിട്ടില്ല',
+
+  // Cognitive Activity Engine
+  activitiesTitle: 'ഇന്നത്തെ ഓർമ്മ വ്യായാമങ്ങൾ',
+  activitiesSubtitle: 'ഓർമ്മശക്തിയും മനസ്സിന്റെ ഉന്മേഷവും നിലനിർത്താൻ ലളിതമായ വ്യായാമങ്ങൾ.',
+  startExercise: 'ആരംഭിക്കുക',
+  backToActivities: 'പട്ടികയിലേക്ക് തിരികെ പോകുക',
+  adaptedLevel: 'അനുയോജ്യമായ നില',
+  ofFive: 'ൽ 5',
+  questionProgress: 'ചോദ്യം',
+  ofTotal: 'ൽ',
+  scoreLabel: 'സ്കോർ:',
+  needHint: 'സൂചന വേണമോ?',
+  showClue: 'സൂചന കാണുക',
+  clueOne: 'സൂചന 1:',
+  clueTwo: 'സൂചന 2:',
+  wellDone: 'വളരെ നന്ന്! മനോഹരമായി ചെയ്തു!',
+  splendidJob: 'നല്ല ശ്രമം',
+  remarkableObservation: 'കൃത്യമായ നിരീക്ഷണം!',
+  perfectSequencing: 'ശരിയായ ക്രമം!',
+  splendidRecall: 'നല്ല ഓർമ്മശക്തി!',
+  takeYourTime: 'പതുക്കെ ചിന്തിക്കൂ, ധൃതിയില്ല.',
+  verifySequence: 'ക്രമം പരിശോധിക്കുക',
+  nextPuzzle: 'അടുത്ത വ്യായാമം',
+  finishHome: 'ഹോമിലേക്ക് പോകുക',
+  readyForQuestions: 'ചോദ്യങ്ങൾക്ക് തയ്യാറാണ്',
+  listenStory: 'സ്നേഹ വായിക്കുന്ന കഥ കേൾക്കുക',
+  pauseVoice: 'ശബ്ദം നിർത്തുക',
+
+  // Activity Modules Titles & Descs
+  photoRecall: 'ഫോട്ടോ ഓർമ്മ',
+  photoRecallDesc: 'പ്രിയപ്പെട്ടവരെയും പഴയ ഓർമ്മകളെയും തിരിച്ചറിയുക',
+  photoQuestion: 'ഫോട്ടോയിലുള്ള ഈ പ്രിയപ്പെട്ട വ്യക്തി ആരാണ്?',
+  photoClueIntro: 'മുഖത്തേക്ക് നന്നായി നോക്കി അവരുമൊത്തുള്ള ഓർമ്മകൾ ഓർത്തുനോക്കൂ.',
+  
+  objectRecognition: 'വസ്തുക്കൾ തിരിച്ചറിയൽ',
+  objectRecognitionDesc: 'നിത്യോപയോഗ സാധനങ്ങൾ എളുപ്പത്തിൽ കണ്ടെത്തുക',
+  objectQuestion: 'ഈ സാധനത്തിന്റെ പേര് പറയാമോ?',
+  categoryLabel: 'വിഭാഗം',
+
+  patternSequence: 'ക്രമം തിരിക്കൽ',
+  patternSequenceDesc: 'ദൈനംദിന കാര്യങ്ങൾ ശരിയായ ക്രമത്തിലാക്കുക',
+
+  storyRecall: 'കഥ ഓർമ്മ',
+  storyRecallDesc: 'കഥ കേട്ടു പ്രധാന കാര്യങ്ങൾ ഓർത്തെടുക്കുക',
+
+  routineRecall: 'ദിനചര്യ ഓർമ്മ',
+  routineRecallDesc: 'നിങ്ങളുടെ ശീലങ്ങൾ ഓർക്കുക',
+  routineQuestion: 'സാധാരണയായി നിങ്ങൾ ഇത് ഏത് സമയത്താണ് ചെയ്യുന്നത്?',
+
+  // Caregiver Portal
+  caregiverTitle: 'മോഡ്യൂൾ 9 • കെയർഗിവർ പോർട്ടൽ',
+  caregiverSubtitle: 'നേരിട്ടുള്ള നിരീക്ഷണം',
+  tabOverview: 'ഉന്മേഷ നില അവലോകനം',
+  tabAnomalies: 'തുടർച്ചയായ മാറ്റങ്ങൾ',
+  tabMemoryBank: 'ഓർമ്മ ശേഖരം',
+  tabTelemetry: 'വിവരങ്ങളും പുരോഗതിയും',
+  vitalityCardTitle: '7 ദിവസത്തെ ഉന്മേഷ നില',
+  latencyCardTitle: 'മറുപടിയുടെ ശരാശരി സമയം',
+  anomaliesCardTitle: 'ശ്രദ്ധിക്കേണ്ട മാറ്റങ്ങൾ',
+  sessionsCardTitle: 'പൂർത്തിയാക്കിയ സെഷനുകൾ',
+  anomalyCalloutTitle: 'കെയർഗിവർ പരിശോധനാ തത്വം',
+  anomalyCalloutDesc: '7 ദിവസത്തിലധികം തുടരുന്ന മാറ്റങ്ങളെ മാത്രമേ സ്നേഹ ഗൗരവമായി കാണുന്നുള്ളൂ. ഒരു ദിവസത്തെ ക്ഷീണം അസുഖമായി കണക്കാക്കില്ല.',
+  verifyActiveFlag: 'മാറ്റം സ്ഥിരീകരിക്കുക',
+
+  // Clinical Report
+  doctorReportTitle: 'മോഡ്യൂൾ 10 • ഡോക്ടർ റിപ്പോർട്ട്',
+  doctorReportSubtitle: 'ഡോക്ടർമാർക്കുള്ള അവലോകന റിപ്പോർട്ട് • പ്രിന്റിന് അനുയോജ്യം',
+  printReport: 'പ്രിന്റ് / സേവ് ചെയ്യുക',
+  clinicalNoticeHeader: 'മെഡിക്കൽ ഉപയോഗ അറിയിപ്പും നിരാകരണവും:',
+  clinicalNoticeBody: 'ഈ റിപ്പോർട്ട് ദൈനംദിന ഓർമ്മകളുടെയും പ്രതികരണങ്ങളുടെയും ഒരു നിരീക്ഷണം മാത്രമാണ്. ഇത് അൽഷിമേഴ്സ് അല്ലെങ്കിൽ ഡിമെൻഷ്യയുടെ ഔദ്യോഗിക മെഡിക്കൽ രോഗനിർണയമല്ല.',
+
+  // Spoken feedback strings for TTS
+  voiceSpokenCorrect: 'വളരെ നന്ന്! നിങ്ങളുടെ ഉത്തരം തികച്ചും ശരിയാണ്.',
+  voiceSpokenTryAgain: 'സാരമില്ല, പതുക്കെ ഒന്നുകൂടി ചിന്തിച്ചു നോക്കൂ.',
+  voiceSpokenClue: 'ഇതാ നിങ്ങൾക്കായി ഒരു ചെറിയ സൂചന:',
+  voiceSpokenPerfectSequence: 'അതിശയകരം! എല്ലാ കാര്യങ്ങളും ശരിയായ ക്രമത്തിലാണ്.'
+};

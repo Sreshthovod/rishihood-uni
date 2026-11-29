@@ -1,0 +1,138 @@
+export const lus = {
+  // Brand & Header
+  appTitle: 'SNEHA',
+  appSubtitle: 'Upate Enkawlna',
+  companionSubtitle: 'I nitin hriatrengna thian duhtak',
+  namaste: 'Chibai',
+  peacefulMorning: 'Zing Chibai',
+  todayQuote: '"I hlim hmel hian mi zawng zawng hnenah thlamuanna a thlen a ni. Hmanlai hun duhawm takte i hre chhuak leh ang u."',
+  editProfileMemories: 'Profile & Hriatrengna Siamthatna',
+  talkToSneha: 'SNEHA Be Rawh',
+  tapAnytimeToSpeak: 'Tawng turin hmet rawh',
+  
+  // Vitality & Metrics
+  todayVitality: "Vawiin Rilru Chakna",
+  optimal: 'Tha Tak',
+  continuousPersonalization: 'Mimal Mamawh Mil Zela Inremna',
+  adaptiveCycleDesc: 'Zir Belh Zelna',
+  tryObserveLearnAdapt: 'Tihchhin → Enchhin → Zir → Siamrem',
+  memoryBankSize: 'Hriatrengna Khawl',
+  facts: 'thu',
+  offlineKnowledgeGraph: 'Hriatna Pengte',
+
+  // Navigation & Modes
+  highContrast: 'Fiah Tak (High Contrast)',
+  patient: 'Upa (Patient)',
+  caregiver: 'Enkawltu',
+  clinical: 'Daktawr',
+  enterPin: 'PIN Dah Rawh',
+  pinDescription: 'Luh nan PIN digit 4 dah rawh.',
+  defaultPinNote: 'Demo PIN: 1234',
+  cancel: 'Sut',
+  verify: 'Fiah Rawh',
+  incorrectPin: 'PIN dik lo.',
+
+  // Voice Companion
+  voiceTitle: 'SNEHA Nena Tawngka Hmanga Inbiakna',
+  voiceSubtitle: 'Mizo tawngin a be thei che • Hriatrengna Khawl a nung',
+  listeningVoice: '🎙️ I aw a ngaithla e...',
+  listeningDesc: 'Hmanhmawh lovin fiah takin sawi rawh',
+  snehaSpeaking: 'SNEHA a tawng mek',
+  listenResponse: 'A chhanna ngaithla rawh',
+  tapToSpeakBtn: 'SNEHA be turin hmet rawh',
+  orTapTopic: 'A nih loh leh thupui thlang rawh',
+  hearAloud: 'Ngaithla Rawh',
+  typePlaceholder: 'Hetah ziak rawh...',
+  memoryUpdated: 'Hriatrengna thar dah a ni:',
+  voiceClose: 'Khar Rawh',
+
+  // Contextual Reminders & Care
+  contextualTitle: 'Nitin Nun Hriatrengna',
+  innovationBadge: 'Thil Thar #2',
+  contextualSubtitle: 'Thingpui in hun leh thil hriat chhuahna',
+  recalledBadge: 'Hrechhuak',
+  yourAnswer: 'I Chhanna:',
+  verifiedMemory: '(Hriatrengna Khawla Fiahna)',
+  medicationsTitle: 'Damdawi & Hriattirna',
+  medicationsSubtitle: 'Hriselna vawn himna pawimawh',
+  strictIndependence: 'Mimal Hriselna',
+  takenAtTime: '✓ Ei tawh',
+  markTaken: 'Ei tawh tia chhinchhiah rawh',
+  markNotTaken: 'La ei lo',
+
+  // Cognitive Activity Engine
+  activitiesTitle: 'Nitin Rilru Chawkphur Tu Infiamna',
+  activitiesSubtitle: 'Hriatrengna leh tawngkam tichak tu infiamna duhawm tak takte.',
+  startExercise: 'Tan Rawh',
+  backToActivities: 'Infiamna List-ah Kir Rawh',
+  adaptedLevel: 'Level',
+  ofFive: '/ 5',
+  questionProgress: 'Zawhna',
+  ofTotal: '/',
+  scoreLabel: 'Point:',
+  needHint: 'Puihna i mamawh em?',
+  showClue: 'Hrilhrukna En Rawh',
+  clueOne: 'Hrilhrukna 1:',
+  clueTwo: 'Hrilhrukna 2:',
+  wellDone: 'A va tha em! I chhang dik chiah!',
+  splendidJob: 'I ti tha hle mai!',
+  remarkableObservation: 'I hmu chhuak thiam hle mai!',
+  perfectSequencing: 'Indawt dan a dik thlap e!',
+  splendidRecall: 'I hriatrengna a tha hle mai!',
+  takeYourTime: 'Hmanhmawh suh, muangchangin sawi rawh.',
+  verifySequence: 'Indawt dan fiah rawh',
+  nextPuzzle: 'A dawt leh',
+  finishHome: 'Kawtchhuahah kir rawh',
+  readyForQuestions: 'Zawhna chhang turin inpeih rawh',
+  listenStory: 'Thawnthu Ngaithla Rawh',
+  pauseVoice: 'Tawp rih rawh',
+
+  // Activity Modules Titles & Descs
+  photoRecall: 'Chhungkua Hriatchhuahna',
+  photoRecallDesc: 'Hmel duhtak leh hmun hlui hriat chhuahna',
+  photoQuestion: 'He thlalaka mi hi tunge a nih le?',
+  photoClueIntro: 'Hmel ngainatawm tak hi en la, hlim takin ngaihtuah rawh.',
+  
+  objectRecognition: 'Thil Hming Hriatchhuahna',
+  objectRecognitionDesc: 'In chhung bungrua hriat chhuahna',
+  objectQuestion: 'He thil hming hi engnge ni le?',
+  categoryLabel: 'Chi',
+
+  patternSequence: 'Indawt Dan Siamremna',
+  patternSequenceDesc: 'Zingkar thiltih indawt dan siamrem rawh',
+
+  storyRecall: 'Mizo Thawnthu & Hriatrengna',
+  storyRecallDesc: 'Thawnthu ngaihnawm tak ngaithla la chhang rawh',
+
+  routineRecall: 'Hun & Nitin Thiltih',
+  routineRecallDesc: 'I zingkar leh tlai hun hman dan',
+  routineQuestion: 'He thil hi eng huna ti nge i nih tlangpui?',
+
+  // Caregiver Portal
+  caregiverTitle: 'Enkawltu Portal',
+  caregiverSubtitle: 'Vil Hna',
+  tabOverview: 'Tlangpui Enna',
+  tabAnomalies: 'Danglamna',
+  tabMemoryBank: 'Hriatrengna Khawl',
+  tabTelemetry: 'Record',
+  vitalityCardTitle: 'Ni 7 Rilru Chakna',
+  latencyCardTitle: 'Chhan Hun',
+  anomaliesCardTitle: 'Danglamna Chhinchhiah',
+  sessionsCardTitle: 'Infiam Zat',
+  anomalyCalloutTitle: 'Enkawltu Kalphung',
+  anomalyCalloutDesc: 'Ni 7 aia rei danglamna chauh SNEHA hian a chhinchhiah thin.',
+  verifyActiveFlag: 'Fiah Rawh',
+
+  // Clinical Report
+  doctorReportTitle: 'Daktawr Report',
+  doctorReportSubtitle: 'Daktawr tan bik liau liau',
+  printReport: 'Print / PDF',
+  clinicalNoticeHeader: 'Hriattirna:',
+  clinicalNoticeBody: 'Hei hi enkawlna tura thil chhinchhiah a ni.',
+
+  // Spoken feedback strings for TTS
+  voiceSpokenCorrect: 'A va ropui em! I chhanna a dik chiah e!',
+  voiceSpokenTryAgain: 'Hmanhmawh lovin han ngaihtuah tha leh rawh.',
+  voiceSpokenClue: 'Puihna tawi te:',
+  voiceSpokenPerfectSequence: 'Indawt dan a dik chiah e!'
+};

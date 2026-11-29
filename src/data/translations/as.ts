@@ -1,0 +1,138 @@
+export const as = {
+  // Brand & Header
+  appTitle: 'স্নেহ (SNEHA)',
+  appSubtitle: 'বয়োজ্যেষ্ঠসকলৰ যত্ন',
+  companionSubtitle: 'আপোনাৰ মৰমৰ দৈনিক স্মৃতি সংগী',
+  namaste: 'নমস্কাৰ',
+  peacefulMorning: 'শুভ প্ৰভাত',
+  todayQuote: '"আপোনাৰ হাঁহিয়ে সকলোৰে মনলৈ প্ৰশান্তি আনে। আহক আমি মনটোক সতেজ কৰি স্মৃতি ৰোমন্থন কৰোঁ।"',
+  editProfileMemories: 'প্ৰফাইল আৰু স্মৃতি সম্পাদনা',
+  talkToSneha: 'স্নেহৰ সৈতে কথা পাতক',
+  tapAnytimeToSpeak: 'কবলৈ যিকোনো সময়তে টিপক',
+  
+  // Vitality & Metrics
+  todayVitality: "আজিৰ মানসিক সজীৱতা",
+  optimal: 'উত্তম',
+  continuousPersonalization: 'ব্যক্তিগত যত্ন প্ৰক্ৰিয়া',
+  adaptiveCycleDesc: 'সক্ৰিয় অভিযোজন চক্ৰ',
+  tryObserveLearnAdapt: 'চেষ্টা → নিৰীক্ষণ → শিকা → অভিযোজন',
+  memoryBankSize: 'স্মৃতি ভঁৰালৰ তথ্য',
+  facts: 'টা তথ্য',
+  offlineKnowledgeGraph: 'অফলাইন জ্ঞান সম্ভাৰ',
+
+  // Navigation & Modes
+  highContrast: 'উচ্চ স্পষ্টতা (High Contrast)',
+  patient: 'জেষ্ঠ ব্যক্তি',
+  caregiver: 'যত্নকাৰী',
+  clinical: 'চিকিৎসক',
+  enterPin: 'সুৰক্ষা পিন (PIN)',
+  pinDescription: 'প্ৰৱেশ কৰিবলৈ অনুগ্ৰহ কৰি ৪-অংকৰ পিন দিয়ক।',
+  defaultPinNote: 'ডেমো পিন: 1234',
+  cancel: 'বাতিল',
+  verify: 'পৰীক্ষা কৰক',
+  incorrectPin: 'ভুল পিন। পুনৰ চেষ্টা কৰক।',
+
+  // Voice Companion
+  voiceTitle: 'স্নেহৰ সৈতে দ্বি-মুখীয়া কথোপকথন',
+  voiceSubtitle: 'অসমীয়াত কথা পাতে • স্মৃতি ভঁৰাল সক্ৰিয়',
+  listeningVoice: '🎙️ আপোনাৰ কথা শুনি থকা হৈছে...',
+  listeningDesc: 'আপোনাৰ নিজৰ সুবিধা মতে স্পষ্টকৈ কওক',
+  snehaSpeaking: 'স্নেহ-ই কথা কৈ আছে',
+  listenResponse: 'স্নেহৰ উত্তৰ শুনক',
+  tapToSpeakBtn: 'স্নেহৰ লগত কথা পাতিবলৈ ইয়াত টিপক',
+  orTapTopic: 'বা তলৰ যিকোনো বিষয়ত কথা পাতক',
+  hearAloud: 'শব্দ শুনক',
+  typePlaceholder: 'বা ইয়াত লিখি কথা পাতক...',
+  memoryUpdated: 'স্মৃতি ভঁৰাল আপডেট হ’ল:',
+  voiceClose: 'বন্ধ কৰক',
+
+  // Contextual Reminders & Care
+  contextualTitle: 'দৈনন্দিন জীৱনৰ স্মৃতি মুহূৰ্ত',
+  innovationBadge: 'উদ্ভাৱন #২',
+  contextualSubtitle: 'দৈনিক চাহ, ফুলনি আৰু কথা-বাৰ্তাৰ লগত স্মৃতি সজীৱ কৰা',
+  recalledBadge: 'মনত পৰিল',
+  yourAnswer: 'আপোনাৰ উত্তৰ:',
+  verifiedMemory: '(স্মৃতি ভঁৰালৰ সৈতে মিলাই চোৱা হ’ল)',
+  medicationsTitle: 'ঔষধ আৰু স্বাস্থ্য সোঁৱৰণী',
+  medicationsSubtitle: 'সুৰক্ষিত স্বাস্থ্য সতৰ্কতা • কেতিয়াও বাদ নপৰে',
+  strictIndependence: 'স্বতন্ত্ৰ স্বাস্থ্য সুৰক্ষা',
+  takenAtTime: '✓ খোৱা হ’ল',
+  markTaken: 'ঔষধ খোৱা বুলি চিহ্নিত কৰক',
+  markNotTaken: 'খোৱা নাই বুলি চিহ্নিত কৰক',
+
+  // Cognitive Activity Engine
+  activitiesTitle: 'দৈনিক মনৰ খেল আৰু স্মৃতি অনুশীলন',
+  activitiesSubtitle: 'স্মৃতি, ভাষা আৰু চিন্তাশক্তি সজীৱ কৰি ৰখা সুন্দৰ মানসিক খেল।',
+  startExercise: 'খেল আৰম্ভ কৰক',
+  backToActivities: 'খেলৰ তালিকালৈ উভতি যাওক',
+  adaptedLevel: 'স্তৰ',
+  ofFive: '/ ৫',
+  questionProgress: 'প্ৰশ্ন',
+  ofTotal: '/',
+  scoreLabel: 'নম্বৰ:',
+  needHint: 'সহায় বা সংকেত লাগে নেকি?',
+  showClue: 'সংকেত দেখুৱাওক',
+  clueOne: 'সংকেত ১:',
+  clueTwo: 'সংকেত ২:',
+  wellDone: 'বৰ ধুনীয়া! বহুত ভাল হৈছে!',
+  splendidJob: 'চমৎকাৰ কাৰ্য্য!',
+  remarkableObservation: 'অসাধাৰণ নিৰীক্ষণ!',
+  perfectSequencing: 'একেবাৰে নিখুঁত অনুক্ৰম!',
+  splendidRecall: 'সুন্দৰ স্মৃতিশক্তি!',
+  takeYourTime: 'ধীৰে-সুস্থে ভাবি কওক, কোনো খৰখেদা নাই।',
+  verifySequence: 'ক্ৰম পৰীক্ষা কৰক',
+  nextPuzzle: 'পৰৱৰ্তী খেল',
+  finishHome: 'মূল পৃষ্ঠালৈ উভতি যাওক',
+  readyForQuestions: 'প্ৰশ্নৰ বাবে সাজু হওক',
+  listenStory: 'স্নেহৰ কাহিনী শুনক',
+  pauseVoice: 'শব্দ বন্ধ কৰক',
+
+  // Activity Modules Titles & Descs
+  photoRecall: 'পৰিয়ালৰ ফটো চিনি উলিওৱা',
+  photoRecallDesc: 'আপোন মানুহৰ চিনাকি মুখ আৰু স্মৃতি মনত পেলাওক',
+  photoQuestion: 'ফটোত থকা আপোন মানুহজন কোন হয় বাৰু?',
+  photoClueIntro: 'মৰমৰ মুখখনলৈ চাওক আৰু পুৰণি মিঠা স্মৃতিবোৰ ভাবক।',
+  
+  objectRecognition: 'দৈনন্দিন সামগ্ৰী চিনাক্তকৰণ',
+  objectRecognitionDesc: 'পুৰণি পৰিচিত বস্তু চিনাক্ত কৰক',
+  objectQuestion: 'এই বস্তুটোৰ নাম কি বাৰু?',
+  categoryLabel: 'শ্ৰেণী',
+
+  patternSequence: 'ক্ৰম আৰু অনুক্ৰম খেল',
+  patternSequenceDesc: 'পুৱাৰ কামবোৰ সঠিক ক্ৰমত সজাওক',
+
+  storyRecall: 'অসমীয়া লোককথা আৰু স্মৃতি',
+  storyRecallDesc: 'সুন্দৰ সাধুকথা শুনক আৰু প্ৰশ্নৰ উত্তৰ দিয়ক',
+
+  routineRecall: 'দৈনিক সময় আৰু অভ্যাস',
+  routineRecallDesc: 'আপোনাৰ দৈনিক নিয়ম আৰু চাহ খোৱাৰ সময়',
+  routineQuestion: 'আপুনি সাধাৰণতে এই কামটো কিমান সময়ত কৰে?',
+
+  // Caregiver Portal
+  caregiverTitle: 'যত্নকাৰী আৰু পৰিয়াল পৰ্টেল',
+  caregiverSubtitle: 'সক্ৰিয় নিৰীক্ষণ',
+  tabOverview: 'সামগ্ৰিক বিশ্লেষণ',
+  tabAnomalies: 'বিশেষ পৰিৱৰ্তন',
+  tabMemoryBank: 'স্মৃতি ভঁৰাল',
+  tabTelemetry: 'বিশ্লেষণ তথ্য',
+  vitalityCardTitle: '৭-দিনীয়া মানসিক সজীৱতা',
+  latencyCardTitle: 'উত্তৰ দিয়াৰ গড় সময়',
+  anomaliesCardTitle: 'সতৰ্কতা সংকেত',
+  sessionsCardTitle: 'মুঠ খেলৰ সংখ্যা',
+  anomalyCalloutTitle: 'যত্নকাৰী সত্য নিৰূপণ নীতি',
+  anomalyCalloutDesc: 'স্নেহ-ই কেৱল ৭ বা তাতকৈ অধিক দিন ধৰি দেখা দিয়া পৰিৱৰ্তনহে নিৰীক্ষণ কৰে।',
+  verifyActiveFlag: 'পত্ৰিত কৰক',
+
+  // Clinical Report
+  doctorReportTitle: 'চিকিৎসক আৰু স্নায়ুৰোগ বিশেষজ্ঞৰ প্ৰতিবেদন',
+  doctorReportSubtitle: 'ডাক্তৰৰ মূল্যায়নৰ বাবে প্ৰস্তুত কৰা বিশেষ ক্লিনিক তথ্য',
+  printReport: 'প্ৰিন্ট / PDF সংৰক্ষণ',
+  clinicalNoticeHeader: 'চিকিৎসা ব্যৱহাৰৰ নিৰ্দেশনা:',
+  clinicalNoticeBody: 'এই প্ৰতিবেদন কেৱল নিৰীক্ষণ তথ্য হিচাপেহে প্ৰস্তুত কৰা হৈছে।',
+
+  // Spoken feedback strings for TTS
+  voiceSpokenCorrect: 'বৰ ধুনীয়া! আপোনাৰ উত্তৰ একেবাৰে সঠিক!',
+  voiceSpokenTryAgain: 'শান্তভাৱে ভাবি পুনৰ চেষ্টা কৰক।',
+  voiceSpokenClue: 'এটা সহজ সংকেত হৈছে:',
+  voiceSpokenPerfectSequence: 'চমৎকাৰ! সকলো কাম সঠিক ক্ৰমত সজোৱা হৈছে।'
+};

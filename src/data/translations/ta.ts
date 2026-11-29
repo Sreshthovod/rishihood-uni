@@ -1,0 +1,138 @@
+export const ta = {
+  // Brand & Header
+  appTitle: 'ஸ்னேகா',
+  appSubtitle: 'நினைவாற்றல் துணை',
+  companionSubtitle: 'உங்கள் அன்பான தினசரி நினைவாற்றல் தோழி',
+  namaste: 'வணக்கம்',
+  peacefulMorning: 'அமைதியான காலைப் பொழுது',
+  todayQuote: '"உங்கள் புன்னகை அனைவருக்கும் நிம்மதியைத் தருகிறது. வாருங்கள், நம் பழைய நினைவுகளை அசைபோடுவோம்."',
+  editProfileMemories: 'சுயவிவரம் & நினைவுகள் மாற்று',
+  talkToSneha: 'ஸ்னேகாவுடன் பேசுங்கள்',
+  tapAnytimeToSpeak: 'இயல்பாகப் பேச எப்போது வேண்டுமானாலும் தொடவும்',
+  
+  // Vitality & Metrics
+  todayVitality: 'இன்றைய சுறுசுறுப்பு நிலை',
+  optimal: 'மிக நன்று',
+  continuousPersonalization: 'தொடர் கற்றல் முறை',
+  adaptiveCycleDesc: 'செயலில் உள்ள சுழற்சி',
+  tryObserveLearnAdapt: 'முயற்சி → கவனித்தல் → கற்றல் → மாற்றம்',
+  memoryBankSize: 'நினைவு வங்கி அளவு',
+  facts: 'தகவல்கள்',
+  offlineKnowledgeGraph: 'பாதுகாப்பான ஆஃப்லைன் தரவு',
+
+  // Navigation & Modes
+  highContrast: 'அதிக மாறுபாடு',
+  patient: 'முதியோர் பயன்முறை',
+  caregiver: 'கவனிப்பாளர் தளம்',
+  clinical: 'மருத்துவ அறிக்கை',
+  enterPin: 'பாதுகாப்பு பின் குறியீடு',
+  pinDescription: 'மருத்துவ விவரங்களைக் காண 4 இலக்க பின் எண்ணை உள்ளிடவும்.',
+  defaultPinNote: 'மாதிரி பின் எண்: 1234',
+  cancel: 'ரத்து செய்',
+  verify: 'சரிபார்',
+  incorrectPin: 'தவறான பின் எண். (மாதிரி பின்: 1234)',
+
+  // Voice Companion
+  voiceTitle: 'ஸ்னேகாவுடன் இருவழி உரையாடல்',
+  voiceSubtitle: 'தமிழில் உரையாடல் • நினைவு வங்கி செயலில் உள்ளது',
+  listeningVoice: '🎙️ உங்கள் குரலைக் கேட்கிறேன்...',
+  listeningDesc: 'மெதுவாகவும் இயல்பாகவும் பேசுங்கள்',
+  snehaSpeaking: 'ஸ்னேகா உங்களிடம் பேசுகிறார்',
+  listenResponse: 'அன்பான பதிலை கேளுங்கள்',
+  tapToSpeakBtn: 'ஸ்னேகாவுடன் பேச இங்கே தொடவும்',
+  orTapTopic: 'அல்லது கீழே உள்ள தலைப்பைத் தொடவும்',
+  hearAloud: 'குரலில் கேட்க',
+  typePlaceholder: 'அல்லது பேச இங்கே தட்டச்சு செய்யவும்...',
+  memoryUpdated: 'நினைவு வங்கி புதுப்பிக்கப்பட்டது:',
+  voiceClose: 'உரையாடலை மூடு',
+
+  // Contextual Reminders & Care
+  contextualTitle: 'வாழ்வியல் நினைவுகள் மற்றும் கவனிப்பு',
+  innovationBadge: 'புதுமை #2',
+  contextualSubtitle: 'தேநீர், தோட்டம் மற்றும் குடும்ப நினைவுகளை இணைக்கும் இனிய தருணங்கள்',
+  recalledBadge: 'நினைவுகூரப்பட்டது',
+  yourAnswer: 'உங்கள் பதில்:',
+  verifiedMemory: '(நினைவு வங்கியால் உறுதி செய்யப்பட்டது)',
+  medicationsTitle: 'சுயாதீன மருந்து நினைவூட்டல்',
+  medicationsSubtitle: 'பாதுகாப்பான நினைவூட்டல் • உடற்பயிற்சிகளால் தடைபடாது',
+  strictIndependence: 'முழுமையான மருத்துவப் பாதுகாப்பு',
+  takenAtTime: '✓ எடுக்கப்பட்ட நேரம்:',
+  markTaken: 'எடுத்துக்கொண்டேன்',
+  markNotTaken: 'இன்னும் எடுக்கவில்லை',
+
+  // Cognitive Activity Engine
+  activitiesTitle: 'தினசரி நினைவாற்றல் பயிற்சிகள்',
+  activitiesSubtitle: 'நினைவாற்றல், மொழி மற்றும் தினசரி ஒழுங்கை சுறுசுறுப்பாக வைத்திருக்க எளிய பயிற்சிகள்.',
+  startExercise: 'பயிற்சியைத் தொடங்கு',
+  backToActivities: 'பயிற்சிப் பட்டியலுக்குத் திரும்பு',
+  adaptedLevel: 'பொருத்தமான நிலை',
+  ofFive: 'இல் 5',
+  questionProgress: 'கேள்வி',
+  ofTotal: 'இல்',
+  scoreLabel: 'மதிப்பெண்:',
+  needHint: 'குறிப்பு வேண்டுமா?',
+  showClue: 'குறிப்பைக் காட்டு',
+  clueOne: 'குறிப்பு 1:',
+  clueTwo: 'குறிப்பு 2:',
+  wellDone: 'அற்புதம்! மிகச் சிறப்பாகச் செய்தீர்கள்!',
+  splendidJob: 'சிறப்பான முயற்சி',
+  remarkableObservation: 'அற்புதமான கவனிப்பு!',
+  perfectSequencing: 'சரியான வரிசை அமைப்பு!',
+  splendidRecall: 'அழகான நினைவுகூர்தல்!',
+  takeYourTime: 'மெதுவாக யோசியுங்கள், அவசரமில்லை.',
+  verifySequence: 'வரிசையைச் சரிபார்க்கவும்',
+  nextPuzzle: 'அடுத்த பயிற்சி',
+  finishHome: 'முகப்புப் பக்கத்திற்குத் திரும்பு',
+  readyForQuestions: 'கேள்விகளுக்குத் தயார்',
+  listenStory: 'ஸ்னேகா குரலில் கதை கேட்க',
+  pauseVoice: 'குரலை நிறுத்து',
+
+  // Activity Modules Titles & Descs
+  photoRecall: 'புகைப்பட நினைவு',
+  photoRecallDesc: 'அன்பானவர்களின் முகங்களை அடையாளம் காணுங்கள்',
+  photoQuestion: 'புகைப்படத்தில் உள்ள அன்பானவர் யார்?',
+  photoClueIntro: 'முகத்தை உற்று நோக்கி, பழைய நினைவுகளை நினைத்துப் பாருங்கள்.',
+  
+  objectRecognition: 'பொருட்கள் அறிதல்',
+  objectRecognitionDesc: 'அன்றாட பொருட்களை எளிதாகக் கண்டறியுங்கள்',
+  objectQuestion: 'இந்தப் பொருளின் பெயரைச் சொல்ல முடியுமா?',
+  categoryLabel: 'வகை',
+
+  patternSequence: 'படிமுறை வரிசை',
+  patternSequenceDesc: 'தினசரி பணிகளைச் சரியான வரிசையில் அமையுங்கள்',
+
+  storyRecall: 'கதை நினைவு',
+  storyRecallDesc: 'அழகிய கதை கேட்டு முக்கிய விஷயங்களை நினைவில் வையுங்கள்',
+
+  routineRecall: 'வழக்கமான அட்டவணை',
+  routineRecallDesc: 'உங்கள் நாளின் பழக்கங்களை நினைவுகூருங்கள்',
+  routineQuestion: 'வழக்கமாக இதை எந்த நேரத்தில் செய்வீர்கள்?',
+
+  // Caregiver Portal
+  caregiverTitle: 'தொகுதி 9 • கவனிப்பாளர் கண்காணிப்பு மற்றும் சரிபார்ப்பு',
+  caregiverSubtitle: 'நேரடி கண்காணிப்பு',
+  tabOverview: 'சுறுசுறுப்பு கண்ணோட்டம்',
+  tabAnomalies: 'தொடர் மாற்றங்கள்',
+  tabMemoryBank: 'நினைவு வங்கி பெட்டகம்',
+  tabTelemetry: 'தினசரி தரவு & மாற்றங்கள்',
+  vitalityCardTitle: '7 நாள் சுறுசுறுப்பு நிலை',
+  latencyCardTitle: 'பதில் சொல்லும் சராசரி நேரம்',
+  anomaliesCardTitle: 'சரிபார்க்க வேண்டிய மாற்றங்கள்',
+  sessionsCardTitle: 'முடிக்கப்பட்ட பயிற்சிகள்',
+  anomalyCalloutTitle: 'கவனிப்பாளர் சரிபார்ப்புக் கொள்கை',
+  anomalyCalloutDesc: '7 நாட்களுக்கு மேலாகத் தொடரும் மாற்றங்களை மட்டுமே ஸ்னேகா எச்சரிக்கையாகக் காட்டுகிறது. ஒரு நாள் சோர்வு நோயாகக் கருதப்படாது.',
+  verifyActiveFlag: 'மாற்றத்தை உறுதி செய்',
+
+  // Clinical Report
+  doctorReportTitle: 'தொகுதி 10 • மருத்துவர் அறிக்கை',
+  doctorReportSubtitle: 'மருத்துவர்களுக்கான விவர அறிக்கை • அச்சிட ஏற்ற வடிவம்',
+  printReport: 'அச்சிடு / PDF சேமி',
+  clinicalNoticeHeader: 'மருத்துவப் பயன்பாட்டு அறிவிப்பு மற்றும் மறுப்பு:',
+  clinicalNoticeBody: 'இந்த அறிக்கை தினசரி செயல்பாடுகளின் தொகுப்பு மட்டுமே. இது தானாக அல்சைமர் அல்லது டிமென்ஷியாவைக் கண்டறியும் மருத்துவச் சான்றிதழ் அல்ல.',
+
+  // Spoken feedback strings for TTS
+  voiceSpokenCorrect: 'மிக நன்று! உங்கள் பதில் முற்றிலும் சரி.',
+  voiceSpokenTryAgain: 'பரவாயில்லை, மெதுவாக யோசித்து மீண்டும் முயற்சி செய்யுங்கள்.',
+  voiceSpokenClue: 'இதோ உங்களுக்கான குறிப்பு:',
+  voiceSpokenPerfectSequence: 'அற்புதம்! அனைத்து பணிகளும் சரியான வரிசையில் உள்ளன.'
+};

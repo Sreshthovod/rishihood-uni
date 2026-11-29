@@ -1,0 +1,138 @@
+export const gu = {
+  // Brand & Header
+  appTitle: 'સ્નેહા',
+  appSubtitle: 'કોગ્નિટિવ કેર',
+  companionSubtitle: 'તમારી વહાલી યાદશક્તિ સાથી',
+  namaste: 'નમસ્તે',
+  peacefulMorning: 'શાંત અને સુંદર સવાર',
+  todayQuote: '"તમારું સ્મિત બધાને શાંતિ આપે છે. ચાલો જૂની મીઠી યાદો તાજી કરીએ અને આનંદથી સમય વિતાવીએ."',
+  editProfileMemories: 'પ્રોફાઇલ અને યાદો બદલો',
+  talkToSneha: 'સ્નેહા સાથે વાત કરો',
+  tapAnytimeToSpeak: 'વાત કરવા ગમે ત્યારે દબાવો',
+  
+  // Vitality & Metrics
+  todayVitality: 'આજની માનસિક સક્રિયતા',
+  optimal: 'શ્રેષ્ઠ',
+  continuousPersonalization: 'અનુકૂલન પ્રક્રિયા',
+  adaptiveCycleDesc: 'સક્રિય ચક્ર',
+  tryObserveLearnAdapt: 'પ્રયાસ → અવલોકન → શીખવું → અનુકૂલન',
+  memoryBankSize: 'સ્મૃતિ બેંક કદ',
+  facts: 'વિગતો',
+  offlineKnowledgeGraph: 'સુરક્ષિત ઓફલાઇન ડેટા',
+
+  // Navigation & Modes
+  highContrast: 'હાઇ કોન્ટ્રાસ્ટ',
+  patient: 'દર્દી મોડ',
+  caregiver: 'સંભાળકર્તા',
+  clinical: 'ડોક્ટર રિપોર્ટ',
+  enterPin: 'સુરક્ષા પિન દાખલ કરો',
+  pinDescription: 'મેડિકલ રિપોર્ટ જોવા ૪ અંકનો પિન નાખો.',
+  defaultPinNote: 'ડેમો પિન: 1234',
+  cancel: 'રદ કરો',
+  verify: 'ચકાસો',
+  incorrectPin: 'ખોટો પિન. (ડેમો પિન: 1234)',
+
+  // Voice Companion
+  voiceTitle: 'સ્નેહા સાથે વાતચીત',
+  voiceSubtitle: 'ગુજરાતીમાં વાતચીત • સ્મૃતિ બેંક સક્રિય',
+  listeningVoice: '🎙️ હું તમારો અવાજ સાંભળી રહી છું...',
+  listeningDesc: 'શાંતિથી અને સહજતાથી બોલો',
+  snehaSpeaking: 'સ્નેહા બોલી રહી છે',
+  listenResponse: 'સ્નેહાનો જવાબ સાંભળો',
+  tapToSpeakBtn: 'સ્નેહા સાથે બોલવા અહીં દબાવો',
+  orTapTopic: 'અથવા નીચેના વિષયોમાંથી કોઈ એક પસંદ કરો',
+  hearAloud: 'અવાજ સાંભળો',
+  typePlaceholder: 'અથવા વાત કરવા અહીં લખો...',
+  memoryUpdated: 'સ્મૃતિ બેંક અપડેટ થઈ:',
+  voiceClose: 'વાતચીત બંધ કરો',
+
+  // Contextual Reminders & Care
+  contextualTitle: 'દૈનિક જીવનની મીઠી યાદો',
+  innovationBadge: 'નવીનતા #૨',
+  contextualSubtitle: 'ચા, બગીચો અને કુટુંબની યાદો સાથે જોડાયેલી સુંદર ક્ષણો',
+  recalledBadge: 'યાદ કર્યું',
+  yourAnswer: 'તમારો જવાબ:',
+  verifiedMemory: '(સ્મૃતિ બેંક દ્વારા ચકાસાયેલ)',
+  medicationsTitle: 'સ્વતંત્ર દવાઓનું રિમાઇન્ડર',
+  medicationsSubtitle: 'સુરક્ષિત આરોગ્ય એલર્ટ • કોઈપણ રમતોથી અવરોધિત નહીં',
+  strictIndependence: 'સંપૂર્ણ સ્વતંત્ર સુરક્ષા એલર્ટ',
+  takenAtTime: '✓ દવા લીધાનો સમય:',
+  markTaken: 'દવા લઈ લીધી',
+  markNotTaken: 'હજુ નથી લીધી',
+
+  // Cognitive Activity Engine
+  activitiesTitle: 'આજની યાદશક્તિ કસરતો',
+  activitiesSubtitle: 'મગજને સક્રિય રાખવા માટે સરળ અને રસપ્રદ કસરતો.',
+  startExercise: 'શરૂ કરો',
+  backToActivities: 'કસરતોની યાદી પર પાછા જાઓ',
+  adaptedLevel: 'અનુકૂળ સ્તર',
+  ofFive: 'માંથી ૫',
+  questionProgress: 'પ્રશ્ન',
+  ofTotal: 'માંથી',
+  scoreLabel: 'સ્કોર:',
+  needHint: 'સંકેત જોઈએ છે?',
+  showClue: 'સંકેત જુઓ',
+  clueOne: 'સંકેત ૧:',
+  clueTwo: 'સંકેત ૨:',
+  wellDone: 'ખૂબ સરસ! તમે ખૂબ સારું કર્યું!',
+  splendidJob: 'ઉમદા પ્રયાસ',
+  remarkableObservation: 'અદ્ભુત નિરીક્ષણ!',
+  perfectSequencing: 'યોગ્ય ક્રમ ગોઠવાયો!',
+  splendidRecall: 'ખૂબ સરસ યાદશક્તિ!',
+  takeYourTime: 'શાંતિથી વિચારો, ઉતાવળ નથી.',
+  verifySequence: 'ક્રમ ચકાસો',
+  nextPuzzle: 'આગળનો કોયડો',
+  finishHome: 'મુખ્ય પેજ પર જાઓ',
+  readyForQuestions: 'પ્રશ્નો માટે તૈયાર છો',
+  listenStory: 'સ્નેહાના અવાજમાં વાર્તા સાંભળો',
+  pauseVoice: 'અવાજ રોકો',
+
+  // Activity Modules Titles & Descs
+  photoRecall: 'ફોટો ઓળખો',
+  photoRecallDesc: 'સ્વજનો અને જૂની યાદોને ઓળખો',
+  photoQuestion: 'ફોટોમાં આ વહાલી વ્યક્તિ કોણ છે?',
+  photoClueIntro: 'ચહેરો ધ્યાનથી જુઓ અને તેમની સાથેની યાદો યાદ કરો.',
+  
+  objectRecognition: 'વસ્તુ ઓળખો',
+  objectRecognitionDesc: 'રોજિંદી વસ્તુઓને સરળ સંકેતોથી ઓળખો',
+  objectQuestion: 'આ વસ્તુનું નામ શું છે?',
+  categoryLabel: 'કેટેગરી',
+
+  patternSequence: 'ક્રમ ગોઠવો',
+  patternSequenceDesc: 'દૈનિક કાર્યોને યોગ્ય ક્રમમાં મૂકો',
+
+  storyRecall: 'વાર્તા સ્મરણ',
+  storyRecallDesc: 'વાર્તા સાંભળો અને મુખ્ય વાતો યાદ રાખો',
+
+  routineRecall: 'દિનચર્યા સ્મરણ',
+  routineRecallDesc: 'તમારી દિનચર્યાને યાદ કરો',
+  routineQuestion: 'સામાન્ય રીતે તમે આ કામ કયા સમયે કરો છો?',
+
+  // Caregiver Portal
+  caregiverTitle: 'મોડ્યુલ ૯ • સંભાળકર્તા પોર્ટલ',
+  caregiverSubtitle: 'સક્રિય દેખરેખ',
+  tabOverview: 'સક્રિયતા સમીક્ષા',
+  tabAnomalies: 'સતત ફેરફારો',
+  tabMemoryBank: 'સ્મૃતિ બેંક',
+  tabTelemetry: 'ડેટા અને અનુકૂલન',
+  vitalityCardTitle: '૭ દિવસની સક્રિયતા',
+  latencyCardTitle: 'સરેરાશ સમય',
+  anomaliesCardTitle: 'ચકાસણી યોગ્ય ફેરફારો',
+  sessionsCardTitle: 'પૂર્ણ સત્રો',
+  anomalyCalloutTitle: 'સંભાળકર્તા ચકાસણી સિદ્ધાંત',
+  anomalyCalloutDesc: 'સ્નેહા ૭ દિવસથી વધુ સમય સુધી ચાલતા ફેરફારોને જ ધ્યાનમાં લે છે. એક દિવસના થાકને બીમારી ગણવામાં આવતી નથી.',
+  verifyActiveFlag: 'ફેરફારની પુષ્ટિ કરો',
+
+  // Clinical Report
+  doctorReportTitle: 'મોડ્યુલ ૧૦ • ડોક્ટર રિપોર્ટ',
+  doctorReportSubtitle: 'ડોક્ટરોની સમીક્ષા માટેનો અહેવાલ • પ્રિન્ટ અથવા પીડીએફ માટે યોગ્ય',
+  printReport: 'પ્રિન્ટ / પીડીએફ સાચવો',
+  clinicalNoticeHeader: 'મેડિકલ ઉપયોગ સૂચના અને અસ્વીકરણ:',
+  clinicalNoticeBody: 'આ રિપોર્ટ માત્ર દૈનિક કામગીરી અને યાદશક્તિનું નિરીક્ષણ છે. આ અલ્ઝાઇમર કે ડિમેન્શિયાનું અંતિમ નિદાન નથી.',
+
+  // Spoken feedback strings for TTS
+  voiceSpokenCorrect: 'ખૂબ સરસ! તમારો જવાબ બિલકુલ સાચો છે.',
+  voiceSpokenTryAgain: 'કાંઈ વાંધો નહીં, શાંતિથી ફરી વિચારો.',
+  voiceSpokenClue: 'આ રહ્યો તમારા માટે એક સરળ સંકેત:',
+  voiceSpokenPerfectSequence: 'ઉત્તમ! બધાં કાર્યો યોગ્ય ક્રમમાં ગોઠવાયા છે.'
+};

@@ -1,0 +1,138 @@
+export const ne = {
+  // Brand & Header
+  appTitle: 'स्नेहा (SNEHA)',
+  appSubtitle: 'ज्येष्ठ नागरिक मानसिक स्याहार',
+  companionSubtitle: 'तपाईंको दैनिक आत्मीय सम्झना साथी',
+  namaste: 'नमस्ते',
+  peacefulMorning: 'शुभ प्रभात',
+  todayQuote: '"तपाईंको मुस्कानले सबैको मनमा शान्ति ल्याउँछ। आउनुहोस्, मनलाई ताजा राखी पुरानो सम्झना गरौं।"',
+  editProfileMemories: 'प्रोफाइल र सम्झना सम्पादन',
+  talkToSneha: 'स्न्हासँग कुरा गर्नुहोस्',
+  tapAnytimeToSpeak: 'बोल्नको लागि छुनुहोस्',
+  
+  // Vitality & Metrics
+  todayVitality: "आजको मानसिक ऊर्जा",
+  optimal: 'उत्कृष्ट',
+  continuousPersonalization: 'व्यक्तिगत हेरचाह प्रक्रिया',
+  adaptiveCycleDesc: 'सक्रिय अनुकूलन चक्र',
+  tryObserveLearnAdapt: 'प्रयास → अवलोकन → सिकाइ → अनुकूलन',
+  memoryBankSize: 'स्मृति भण्डार',
+  facts: 'तथ्यहरू',
+  offlineKnowledgeGraph: 'अफलाइन ज्ञान भण्डार',
+
+  // Navigation & Modes
+  highContrast: 'उच्च स्पष्टता (High Contrast)',
+  patient: 'ज्येष्ठ नागरिक',
+  caregiver: 'हेरचाहकर्ता',
+  clinical: 'चिकित्सक',
+  enterPin: 'सुरक्षा पिन (PIN)',
+  pinDescription: 'प्रवेश गर्न कृपया ४-अङ्कको पिन हाल्नुहोस्।',
+  defaultPinNote: 'डेमो पिन: 1234',
+  cancel: 'रद्द',
+  verify: 'प्रमाणित गर्नुहोस्',
+  incorrectPin: 'गलत पिन। पुन: प्रयास गर्नुहोस्।',
+
+  // Voice Companion
+  voiceTitle: 'स्न्हासँग दोहोरो कुराकानी',
+  voiceSubtitle: 'नेपालीमा बोल्दछ • स्मृति भण्डार सक्रिय',
+  listeningVoice: '🎙️ तपाईंको आवाज सुन्दैछ...',
+  listeningDesc: 'आफ्नो सहज गतिमा स्पष्ट बोल्नुहोस्',
+  snehaSpeaking: 'स्न्हा बोल्दै हुनुहुन्छ',
+  listenResponse: 'स्न्हाको उत्तर सुन्नुहोस्',
+  tapToSpeakBtn: 'स्न्हासँग बोल्न यहाँ छुनुहोस्',
+  orTapTopic: 'वा तलको विषयहरूमा कुरा गर्नुहोस्',
+  hearAloud: 'आवाज सुन्नुहोस्',
+  typePlaceholder: 'वा यहाँ लेखेर कुरा गर्नुहोस्...',
+  memoryUpdated: 'स्मृति भण्डार अद्यावधिक भयो:',
+  voiceClose: 'बन्द गर्नुहोस्',
+
+  // Contextual Reminders & Care
+  contextualTitle: 'दैनिक जीवनको स्मृति क्षण',
+  innovationBadge: 'नवाचार #२',
+  contextualSubtitle: 'दैनिक चिया र परिवारसँग सम्झना ताजा बनाउने',
+  recalledBadge: 'सम्झनुभयो',
+  yourAnswer: 'तपाईंको उत्तर:',
+  verifiedMemory: '(स्मृति भण्डारसँग प्रमाणित)',
+  medicationsTitle: 'औषधि र स्वास्थ्य सम्झना',
+  medicationsSubtitle: 'सुरक्षित स्वास्थ्य सूचना • कहिल्यै नछुट्ने',
+  strictIndependence: 'स्वतन्त्र स्वास्थ्य सुरक्षा',
+  takenAtTime: '✓ खाइयो',
+  markTaken: 'औषधि खाइयो भनी चिन्ह लगाउनुहोस्',
+  markNotTaken: 'खाइएको छैन',
+
+  // Cognitive Activity Engine
+  activitiesTitle: 'दैनिक मानसिक खेल र अभ्यास',
+  activitiesSubtitle: 'स्मृति, भाषा र सोच्ने शक्ति ताजा राख्ने सुन्दर खेलहरू।',
+  startExercise: 'खेल सुरु गर्नुहोस्',
+  backToActivities: 'खेल सूचीमा फर्कनुहोस्',
+  adaptedLevel: 'तह',
+  ofFive: '/ ५',
+  questionProgress: 'प्रश्न',
+  ofTotal: '/',
+  scoreLabel: 'अङ्क:',
+  needHint: 'कुनै संकेत चाहिन्छ?',
+  showClue: 'संकेत हेर्नुहोस्',
+  clueOne: 'संकेत १:',
+  clueTwo: 'संकेत २:',
+  wellDone: 'धेरै राम्रो! सही उत्तर!',
+  splendidJob: 'उत्कृष्ट कार्य!',
+  remarkableObservation: 'असाधारण अवलोकन!',
+  perfectSequencing: 'एकदम सही क्रम!',
+  splendidRecall: 'सुन्दर स्मरणशक्ति!',
+  takeYourTime: 'आरामसँग सोचेर भन्नुहोस्, कुनै हतार छैन।',
+  verifySequence: 'क्रम जाँच्नुहोस्',
+  nextPuzzle: 'अर्को खेल',
+  finishHome: 'गृहपृष्ठमा फर्कनुहोस्',
+  readyForQuestions: 'प्रश्नहरूको लागि तयार हुनुहोस्',
+  listenStory: 'स्न्हाको कथा सुन्नुहोस्',
+  pauseVoice: 'आवाज रोक्नुहोस्',
+
+  // Activity Modules Titles & Descs
+  photoRecall: 'पारिवारिक तस्बिर पहिचान',
+  photoRecallDesc: 'आफ्ना प्यारा मानिसहरूको अनुहार र सम्झना सम्झनुहोस्',
+  photoQuestion: 'तस्बिरमा भएको यो प्यारा व्यक्ति को हुनुहुन्छ?',
+  photoClueIntro: 'अनुहारको न्यानो मुस्कान हेर्नुहोस् र पुराना सम्झना सम्झनुहोस्।',
+  
+  objectRecognition: 'दैनिक वस्तुहरूको पहिचान',
+  objectRecognitionDesc: 'पुराना परिचित वस्तुहरू पहिचान गर्नुहोस्',
+  objectQuestion: 'यो घरायसी वस्तुको नाम के हो?',
+  categoryLabel: 'वर्ग',
+
+  patternSequence: 'क्रमबद्धता खेल',
+  patternSequenceDesc: 'बिहानी कार्यहरू सही क्रममा मिलाउनुहोस्',
+
+  storyRecall: 'पहाडी लोककथा र सम्झना',
+  storyRecallDesc: 'सुन्दर कथा सुन्नुहोस् र प्रश्नहरूको उत्तर दिनुहोस्',
+
+  routineRecall: 'दैनिक दिनचर्या र समय',
+  routineRecallDesc: 'आफ्नो दैनिक चिया र घुम्ने समय सम्झनुहोस्',
+  routineQuestion: 'तपाईं सामान्यतया यो कार्य कुन समयमा गर्नुहुन्छ?',
+
+  // Caregiver Portal
+  caregiverTitle: 'हेरचाहकर्ता र परिवार पोर्टल',
+  caregiverSubtitle: 'सक्रिय निगरानी',
+  tabOverview: 'समग्र विश्लेषण',
+  tabAnomalies: 'परिवर्तनहरू',
+  tabMemoryBank: 'स्मृति भण्डार',
+  tabTelemetry: 'विवरण',
+  vitalityCardTitle: '७-दिने मानसिक ऊर्जा',
+  latencyCardTitle: 'औसत प्रतिक्रिया समय',
+  anomaliesCardTitle: 'संकेतहरू',
+  sessionsCardTitle: 'कुल खेल संख्या',
+  anomalyCalloutTitle: 'हेरचाहकर्ता प्रमाणिकरण सिद्धान्त',
+  anomalyCalloutDesc: 'स्न्हाले कम्तीमा ७ दिन लगातार देखिएको परिवर्तनलाई मात्र ध्यान दिन्छ।',
+  verifyActiveFlag: 'प्रमाणित गर्नुहोस्',
+
+  // Clinical Report
+  doctorReportTitle: 'चिकित्सकीय मूल्याङ्कन प्रतिवेदन',
+  doctorReportSubtitle: 'डाक्टरको लागि तयार पारिएको विशेष क्लिनिकल विवरण',
+  printReport: 'प्रिन्ट / PDF',
+  clinicalNoticeHeader: 'चिकित्सकीय सूचना:',
+  clinicalNoticeBody: 'यो प्रतिवेदन केवल अवलोकन विवरणको रूपमा मात्र प्रयोग गरिनुपर्छ।',
+
+  // Spoken feedback strings for TTS
+  voiceSpokenCorrect: 'धेरै राम्रो! तपाईंको उत्तर एकदमै सही छ!',
+  voiceSpokenTryAgain: 'आरामसँग सोचेर फेरि प्रयास गर्नुहोस्।',
+  voiceSpokenClue: 'एउटा सजिलो संकेत:',
+  voiceSpokenPerfectSequence: 'उत्कृष्ट! सबै कार्यहरू सही क्रममा छन्।'
+};

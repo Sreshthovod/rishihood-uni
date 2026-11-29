@@ -1,0 +1,138 @@
+export const kn = {
+  // Brand & Header
+  appTitle: 'ಸ್ನೇಹ',
+  appSubtitle: 'ಕಾಗ್ನಿಟಿವ್ ಕೇರ್',
+  companionSubtitle: 'ನಿಮ್ಮ ಪ್ರೀತಿಯ ನೆನಪಿನ ಸಂಗಾತಿ',
+  namaste: 'ನಮಸ್ಕಾರ',
+  peacefulMorning: 'ಶಾಂತಿಯುತ ಬೆಳಗು',
+  todayQuote: '"ನಿಮ್ಮ ಮಂದಹಾಸ ಎಲ್ಲರಿಗೂ ನೆಮ್ಮದಿ ನೀಡುತ್ತದೆ. ಬನ್ನಿ, ಹಳೆಯ ಸಿಹಿ ನೆನಪುಗಳನ್ನು ಸ್ಮರಿಸಿ ಸಮಯ ಕಳೆಯೋಣ."',
+  editProfileMemories: 'ವಿವರ & ನೆನಪು ಬದಲಾಯಿಸಿ',
+  talkToSneha: 'ಸ್ನೇಹ ಜೊತೆ ಮಾತನಾಡಿ',
+  tapAnytimeToSpeak: 'ಸಹಜವಾಗಿ ಮಾತನಾಡಲು ಯಾವುದೇ ಸಮಯದಲ್ಲಿ ಒತ್ತಿ',
+  
+  // Vitality & Metrics
+  todayVitality: 'ಇಂದಿನ ಮಾನಸಿಕ ಚೈತನ್ಯ',
+  optimal: 'ಉತ್ತಮ',
+  continuousPersonalization: 'ಅನುಕೂಲಕರ ಕಲಿಕೆ',
+  adaptiveCycleDesc: 'ಸಕ್ರಿಯ ಸೈಕಲ್',
+  tryObserveLearnAdapt: 'ಪ್ರಯತ್ನ → ವೀಕ್ಷಣೆ → ಕಲಿಕೆ → ಹೊಂದಾಣಿಕೆ',
+  memoryBankSize: 'ನೆನಪಿನ ಭಂಡಾರ',
+  facts: 'ವಿಷಯಗಳು',
+  offlineKnowledgeGraph: 'ಸುರಕ್ಷಿತ ಆಫ್‌ಲೈನ್ ಡೇಟಾ',
+
+  // Navigation & Modes
+  highContrast: 'ಹೈ ಕಾಂಟ್ರಾಸ್ಟ್',
+  patient: 'ಹಿರಿಯರ ಮೋಡ್',
+  caregiver: 'ಪಾಲಕರು',
+  clinical: 'ವೈದ್ಯರ ವರದಿ',
+  enterPin: 'ಪಿನ್ ನಮೂದಿಸಿ',
+  pinDescription: 'ವೈದ್ಯಕೀಯ ಮಾಹಿತಿ ನೋಡಲು ೪ ಅಂಕಿಗಳ ಪಿನ್ ಹಾಕಿ.',
+  defaultPinNote: 'ಮಾದರಿ ಪಿನ್: 1234',
+  cancel: 'ರದ್ದು',
+  verify: 'ದೃಢೀಕರಿಸಿ',
+  incorrectPin: 'ತಪ್ಪು ಪಿನ್. (ಮಾದರಿ ಪಿನ್: 1234)',
+
+  // Voice Companion
+  voiceTitle: 'ಸ್ನೇಹ ಜೊತೆ ದ್ವಿಮುಖ ಸಂಭಾಷಣೆ',
+  voiceSubtitle: 'ಕನ್ನಡದಲ್ಲಿ ಮಾತುಕತೆ • ನೆನಪಿನ ಸಂಗಾತಿ ಸಕ್ರಿಯ',
+  listeningVoice: '🎙️ ನಿಮ್ಮ ಮಾತುಗಳನ್ನು ಆಲಿಸುತ್ತಿದ್ದೇನೆ...',
+  listeningDesc: 'ನಿಧಾನವಾಗಿ ಮತ್ತು ಸ್ಪಷ್ಟವಾಗಿ ಮಾತನಾಡಿ',
+  snehaSpeaking: 'ಸ್ನೇಹ ಮಾತನಾಡುತ್ತಿದ್ದಾರೆ',
+  listenResponse: 'ಸ್ನೇಹ ಅವರ ಉತ್ತರವನ್ನು ಆಲಿಸಿ',
+  tapToSpeakBtn: 'ಸ್ನೇಹ ಜೊತೆ ಮಾತನಾಡಲು ಇಲ್ಲಿ ಒತ್ತಿ',
+  orTapTopic: 'ಅಥವಾ ಕೆಳಗಿನ ವಿಷಯಗಳಲ್ಲಿ ಒಂದನ್ನು ಆರಿಸಿ',
+  hearAloud: 'ಧ್ವನಿ ಕೇಳಿ',
+  typePlaceholder: 'ಅಥವಾ ಮಾತನಾಡಲು ಇಲ್ಲಿ ಬರೆಯಿರಿ...',
+  memoryUpdated: 'ನೆನಪಿನ ಭಂಡಾರ ನವೀಕರಣಗೊಂಡಿದೆ:',
+  voiceClose: 'ಸಂಭಾಷಣೆ ಮುಕ್ತಾಯ',
+
+  // Contextual Reminders & Care
+  contextualTitle: 'ದೈನಂದಿನ ಜೀವನದ ನೆನಪು ಮತ್ತು ಕಾಳಜಿ',
+  innovationBadge: 'ಹೊಸತನ #೨',
+  contextualSubtitle: 'ಚಹಾ, ಗಿಡಗಳು ಮತ್ತು ಕುಟುಂಬದ ನೆನಪುಗಳನ್ನು ಜೋಡಿಸುವ ಸಿಹಿ ಕ್ಷಣಗಳು',
+  recalledBadge: 'ನೆನಪಿಸಿಕೊಂಡಿದ್ದೀರಿ',
+  yourAnswer: 'ನಿಮ್ಮ ಉತ್ತರ:',
+  verifiedMemory: '(ನೆನಪಿನ ಭಂಡಾರದಿಂದ ಪರಿಶೀಲಿಸಲಾಗಿದೆ)',
+  medicationsTitle: 'ಸ್ವತಂತ್ರ ಔಷಧಿ ಜ್ಞಾಪನೆ',
+  medicationsSubtitle: 'ಸುರಕ್ಷಿತ ಆರೋಗ್ಯ ಸೂಚನೆಗಳು • ಯಾವುದೇ ಆಟಗಳಿಗೆ ಅಡ್ಡಿಯಿಲ್ಲ',
+  strictIndependence: 'ಸಂಪೂರ್ಣ ಸ್ವತಂತ್ರ ವೈದ್ಯಕೀಯ ರಕ್ಷಣೆ',
+  takenAtTime: '✓ ಮಾತ್ರೆ ತೆಗೆದುಕೊಂಡ ಸಮಯ:',
+  markTaken: 'ತೆಗೆದುಕೊಂಡೆ',
+  markNotTaken: 'ಇನ್ನೂ ತೆಗೆದುಕೊಂಡಿಲ್ಲ',
+
+  // Cognitive Activity Engine
+  activitiesTitle: 'ದೈನಂದಿನ ನೆನಪಿನ ಚಟುವಟಿಕೆಗಳು',
+  activitiesSubtitle: 'ಮೆದುಳನ್ನು ಚುರುಕಾಗಿಡಲು ಮತ್ತು ನೆನಪಿನ ಶಕ್ತಿಯನ್ನು ಕಾಪಾಡಲು ಸರಳ ಚಟುವಟಿಕೆಗಳು.',
+  startExercise: 'ಪ್ರಾರಂಭಿಸಿ',
+  backToActivities: 'ಪಟ್ಟಿಗೆ ಹಿಂತಿರುಗಿ',
+  adaptedLevel: 'ಹೊಂದಿಕೊಂಡ ಮಟ್ಟ',
+  ofFive: 'ರಲ್ಲಿ ೫',
+  questionProgress: 'ಪ್ರಶ್ನೆ',
+  ofTotal: 'ರಲ್ಲಿ',
+  scoreLabel: 'ಅಂಕ:',
+  needHint: 'ಸುಳಿವು ಬೇಕೇ?',
+  showClue: 'ಸುಳಿವು ನೋಡಿ',
+  clueOne: 'ಸುಳಿವು ೧:',
+  clueTwo: 'ಸುಳಿವು ೨:',
+  wellDone: 'ತುಂಬಾ ಒಳ್ಳೆಯದು! ಅದ್ಭುತವಾಗಿ ಮಾಡಿದ್ದೀರಿ!',
+  splendidJob: 'ಉತ್ತಮ ಪ್ರಯತ್ನ',
+  remarkableObservation: 'ನಿಖರವಾದ ಗುರುತಿಸುವಿಕೆ!',
+  perfectSequencing: 'ಸರಿಯಾದ ಜೋಡಣೆ!',
+  splendidRecall: 'ಚೆನ್ನಾಗಿ ನೆನಪಿಸಿಕೊಂಡಿದ್ದೀರಿ!',
+  takeYourTime: 'ಶಾಂತವಾಗಿ ಯೋಚಿಸಿ, ಅವಸರವಿಲ್ಲ.',
+  verifySequence: 'ಕ್ರಮವನ್ನು ಪರಿಶೀಲಿಸಿ',
+  nextPuzzle: 'ಮುಂದಿನ ಚಟುವಟಿಕೆ',
+  finishHome: 'ಮುಖಪುಟಕ್ಕೆ ಹಿಂತಿರುಗಿ',
+  readyForQuestions: 'ಪ್ರಶ್ನೆಗಳಿಗೆ ಸಿದ್ಧರಿದ್ದೀರಿ',
+  listenStory: 'ಸ್ನೇಹ ಧ್ವನಿಯಲ್ಲಿ ಕಥೆ ಕೇಳಿ',
+  pauseVoice: 'ಧ್ವನಿ ನಿಲ್ಲಿಸಿ',
+
+  // Activity Modules Titles & Descs
+  photoRecall: 'ಭಾವಚಿತ್ರ ಗುರುತಿಸುವಿಕೆ',
+  photoRecallDesc: 'ಆಪ್ತರ ಮುಖಗಳನ್ನು ಗುರುತಿಸಿ ನೆನಪಿಸಿಕೊಳ್ಳಿ',
+  photoQuestion: 'ಫೋಟೋದಲ್ಲಿರುವ ಈ ಪ್ರೀತಿಯ ವ್ಯಕ್ತಿ ಯಾರು?',
+  photoClueIntro: 'ಮುಖವನ್ನು ಚೆನ್ನಾಗಿ ಗಮನಿಸಿ ಅವರೊಂದಿಗಿನ ನೆನಪುಗಳನ್ನು ಸ್ಮರಿಸಿ.',
+  
+  objectRecognition: 'ವಸ್ತುಗಳ ಗುರುತಿಸುವಿಕೆ',
+  objectRecognitionDesc: 'ದೈನಂದಿನ ವಸ್ತುಗಳನ್ನು ಸುಲಭ ಸುಳಿವುಗಳಿಂದ ಗುರುತಿಸಿ',
+  objectQuestion: 'ಈ ವಸ್ತುವಿನ ಹೆಸರು ಹೇಳಬಲ್ಲಿರಾ?',
+  categoryLabel: 'ವರ್ಗ',
+
+  patternSequence: 'ಕ್ರಮಬದ್ಧ ಜೋಡಣೆ',
+  patternSequenceDesc: 'ಕೆಲಸಗಳನ್ನು ಸರಿಯಾದ ಕ್ರಮದಲ್ಲಿ ಜೋಡಿಸಿ',
+
+  storyRecall: 'ಕಥೆಯ ನೆನಪು',
+  storyRecallDesc: 'ಸುಂದರ ಕಥೆಯನ್ನು ಆಲಿಸಿ ನೆನಪಿಡಿ',
+
+  routineRecall: 'ದಿನಚರಿಯ ನೆನಪು',
+  routineRecallDesc: 'ನಿಮ್ಮ ದಿನದ ಸಮಯಗಳನ್ನು ಸ್ಮರಿಸಿ',
+  routineQuestion: 'ಸಾಮಾನ್ಯವಾಗಿ ನೀವು ಈ ಕೆಲಸವನ್ನು ಯಾವ ಸಮಯದಲ್ಲಿ ಮಾಡುತ್ತೀರಿ?',
+
+  // Caregiver Portal
+  caregiverTitle: 'ಮಾಡ್ಯೂಲ್ ೯ • ಪಾಲಕರ ಮೇಲ್ವಿಚಾರಣೆ ಮತ್ತು ದೃಢೀಕರಣ',
+  caregiverSubtitle: 'ನೇರ ಮೇಲ್ವಿಚಾರಣೆ',
+  tabOverview: 'ಚೈತನ್ಯದ ಅವಲೋಕನ',
+  tabAnomalies: 'ನಿರಂತರ ಬದಲಾವಣೆಗಳು',
+  tabMemoryBank: 'ನೆನಪಿನ ಭಂಡಾರ',
+  tabTelemetry: 'ದೈನಂದಿನ ಮಾಹಿತಿ ಮತ್ತು ಕಲಿಕೆ',
+  vitalityCardTitle: '೭ ದಿನಗಳ ಚೈತನ್ಯ ಮಟ್ಟ',
+  latencyCardTitle: 'ಉತ್ತರಿಸಲು ತೆಗೆದುಕೊಂಡ ಸರಾಸರಿ ಸಮಯ',
+  anomaliesCardTitle: 'ಪರಿಶೀಲಿಸಬೇಕಾದ ಬದಲಾವಣೆಗಳು',
+  sessionsCardTitle: 'ಪೂರ್ಣಗೊಂಡ ಸೆಷನ್‌ಗಳು',
+  anomalyCalloutTitle: 'ಪಾಲಕರ ಪರಿಶೀಲನಾ ತತ್ವ',
+  anomalyCalloutDesc: '೭ ದಿನಗಳಿಗಿಂತ ಹೆಚ್ಚು ಕಾಲ ಉಳಿಯುವ ಬದಲಾವಣೆಗಳನ್ನು ಮಾತ್ರ ಸ್ನೇಹಾ ಗಂಭೀರವಾಗಿ ಪರಿಗಣಿಸುತ್ತದೆ. ಒಂದು ದಿನದ ದಣಿವನ್ನು ಕಾಯಿಲೆ ಎಂದು ಭಾವಿಸುವುದಿಲ್ಲ.',
+  verifyActiveFlag: 'ಬದಲಾವಣೆಯನ್ನು ಖಚಿತಪಡಿಸಿ',
+
+  // Clinical Report
+  doctorReportTitle: 'ಮಾಡ್ಯೂಲ್ ೧೦ • ವೈದ್ಯರ ವರದಿ',
+  doctorReportSubtitle: 'ವೈದ್ಯಕೀಯ ತಪಾಸಣೆಗಾಗಿ ಸಿದ್ಧಪಡಿಸಿದ ವರದಿ • ಪ್ರಿಂಟ್ ಅಥವಾ ಪಿಡಿಎಫ್‌ಗೆ ಸೂಕ್ತ',
+  printReport: 'ಪ್ರಿಂಟ್ / ಪಿಡಿಎಫ್ ಉಳಿಸಿ',
+  clinicalNoticeHeader: 'ವೈದ್ಯಕೀಯ ಬಳಕೆ ಸೂಚನೆ ಮತ್ತು ಹಕ್ಕು ನಿರಾಕರಣೆ:',
+  clinicalNoticeBody: 'ಈ ವರದಿಯು ದೈನಂದಿನ ಚಟುವಟಿಕೆಗಳ ವೀಕ್ಷಣೆಯ ಸಾರಾಂಶವಾಗಿದೆ. ಇದು ಅಲ್ಝೈಮರ್ಸ್ ಅಥವಾ ಬುದ್ಧಿಮಾಂದ್ಯತೆಯ ಅಂತಿಮ ರೋಗನಿರ್ಣಯವಲ್ಲ.',
+
+  // Spoken feedback strings for TTS
+  voiceSpokenCorrect: 'ತುಂಬಾ ಒಳ್ಳೆಯದು! ನಿಮ್ಮ ಉತ್ತರ ಸರಿಯಾಗಿದೆ.',
+  voiceSpokenTryAgain: 'ಪರವಾಗಿಲ್ಲ, ನಿಧಾನವಾಗಿ ಯೋಚಿಸಿ ಮತ್ತೊಮ್ಮೆ ಪ್ರಯತ್ನಿಸಿ.',
+  voiceSpokenClue: 'ಇಲ್ಲಿ ನಿಮಗಾಗಿ ಒಂದು ಸುಳಿವು ಇದೆ:',
+  voiceSpokenPerfectSequence: 'ಅದ್ಭುತ! ಎಲ್ಲಾ ಕೆಲಸಗಳನ್ನು ಸರಿಯಾದ ಕ್ರಮದಲ್ಲಿ ಜೋಡಿಸಲಾಗಿದೆ.'
+};

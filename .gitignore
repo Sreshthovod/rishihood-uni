@@ -1,0 +1,56 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Node dependencies
+node_modules
+dist
+dist-ssr
+*.local
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Scratch / Temporary files
+scratch/
+_
+
+# Capacitor & Android builds
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/**/.gradle/
+android/**/build/
+android/capacitor-cordova-android-plugins/build/
+
+# Flutter mobile (sneha_mobile)
+sneha_mobile/.dart_tool/
+sneha_mobile/.idea/
+sneha_mobile/build/
+sneha_mobile/.flutter-plugins
+sneha_mobile/.flutter-plugins-dependencies
+sneha_mobile/android/.gradle/
+sneha_mobile/android/local.properties
+sneha_mobile/**/.gradle/
+sneha_mobile/**/build/

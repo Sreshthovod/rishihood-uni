@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">SNEHA Cognitive Care</string>
+    <string name="title_activity_main">SNEHA Cognitive Care</string>
+    <string name="package_name">com.sneha.cognitivecare</string>
+    <string name="custom_url_scheme">com.sneha.cognitivecare</string>
+</resources>

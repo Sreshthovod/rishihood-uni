@@ -1,0 +1,409 @@
+@import "tailwindcss";
+
+/* Self-hosted (SIL Open Font License; see public/fonts/README.md) so the app works offline. */
+@font-face {
+  font-family: 'Outfit';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url('/fonts/outfit-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Outfit';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url('/fonts/outfit-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/fonts/plus-jakarta-sans-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/fonts/plus-jakarta-sans-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+:root {
+  /* Script fallbacks use fonts already on the device (Assamese/Bengali and Devanagari), nothing downloaded */
+  --font-scripts: 'Noto Sans Bengali', 'Kohinoor Bangla', 'Noto Sans Devanagari', 'Kohinoor Devanagari', 'Nirmala UI', 'Mangal';
+  --font-primary: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, var(--font-scripts), sans-serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, var(--font-scripts), sans-serif;
+
+  /* Calming, high-contrast, elderly-friendly palette */
+  --bg-main: #FAF8F5;
+  --bg-card: #FFFFFF;
+  --bg-card-subtle: #F3EFEA;
+  --text-primary: #1C2833;
+  --text-secondary: #475569;
+  --text-muted: #64748B;
+
+  /* Primary Brand (SNEHA warm calming ocean teal) */
+  --primary-color: #1B4965;
+  --primary-light: #EBF4F6;
+  --primary-hover: #133950;
+  /* Set from the regional theme at run time (src/domain/themeColors.ts) */
+  --primary-soft: #2A7B9B;
+  --theme-accent: #D97706;
+
+  /* Secondary Accents */
+  --accent-warm: #C05621; /* Warm saffron/terracotta */
+  --accent-sage: #2D6A4F; /* Soothing garden sage */
+  --accent-amber: #D97706; /* Golden warm glow */
+  --accent-purple: #553C9A; /* Royal calm */
+
+  /* Status Colors */
+  --status-success: #1E824C;
+  --status-warning: #B45309;
+  --status-danger: #991B1B;
+  --status-info: #0369A1;
+
+  /* Accessibility Metrics */
+  --touch-target-min: 56px;
+  --radius-lg: 20px;
+  --radius-md: 14px;
+  --radius-sm: 8px;
+  --shadow-sm: 0 2px 6px rgba(0,0,0,0.04);
+  --shadow-md: 0 4px 14px rgba(27, 73, 101, 0.08);
+  --shadow-lg: 0 10px 25px rgba(27, 73, 101, 0.12);
+}
+
+/* High Contrast Mode Override */
+.high-contrast-mode {
+  --bg-main: #0F172A;
+  --bg-card: #1E293B;
+  --bg-card-subtle: #334155;
+  --text-primary: #F8FAFC;
+  --text-secondary: #E2E8F0;
+  --text-muted: #CBD5E1;
+  --primary-color: #38BDF8;
+  --primary-light: #0369A1;
+  --primary-hover: #7DD3FC;
+  --accent-warm: #FDBA74;
+  --accent-sage: #4ADE80;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+}
+
+/* Force hide all scrollbars on all elements in Chrome, Safari, Edge, Firefox */
+::-webkit-scrollbar,
+*::-webkit-scrollbar,
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  background: transparent !important;
+}
+
+html {
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: transparent; /* Video fills the background instead */
+  color: var(--text-primary);
+  line-height: 1.6;
+  font-size: 1.15rem;
+  overflow-x: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+  min-height: 100vh;
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: var(--font-primary);
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--text-primary);
+}
+
+/* Base button with minimum 56px touch target for elderly hands */
+.btn-elderly {
+  min-height: var(--touch-target-min);
+  padding: 14px 24px;
+  border-radius: var(--radius-md);
+  font-family: var(--font-primary);
+  font-size: 1.2rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  border: none;
+  outline: none;
+  box-shadow: var(--shadow-sm);
+}
+
+.btn-elderly:active {
+  transform: scale(0.97);
+}
+
+.btn-primary {
+  background-color: var(--primary-color) !important;
+  color: #FFFFFF !important;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-hover) !important;
+  box-shadow: var(--shadow-md);
+}
+
+.btn-accent {
+  background-color: var(--accent-warm) !important;
+  color: #FFFFFF !important;
+}
+
+.btn-sage {
+  background-color: var(--accent-sage) !important;
+  color: #FFFFFF !important;
+}
+
+.btn-outline {
+  background-color: var(--bg-card) !important;
+  border: 2px solid var(--primary-color) !important;
+  color: var(--primary-color) !important;
+}
+
+.btn-voice {
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-soft) 100%) !important;
+  color: #FFFFFF !important;
+  border-radius: 9999px !important;
+  box-shadow: 0 6px 20px rgba(27, 73, 101, 0.3) !important;
+}
+
+/* Accessible card styling */
+.card-elderly {
+  background-color: var(--bg-card);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  border: 1px solid rgba(0,0,0,0.08);
+  box-shadow: var(--shadow-md);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-interactive {
+  cursor: pointer;
+}
+
+.card-interactive:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--primary-color);
+}
+
+/* Calming Breathing Aura for SNEHA Companion Avatar */
+@keyframes breathingGlow {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(27, 73, 101, 0.35);
+  }
+  50% {
+    transform: scale(1.04);
+    box-shadow: 0 0 0 20px rgba(27, 73, 101, 0);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(27, 73, 101, 0.35);
+  }
+}
+
+@keyframes listeningPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(192, 86, 33, 0.5);
+    border-color: #C05621;
+  }
+  50% {
+    box-shadow: 0 0 0 24px rgba(192, 86, 33, 0);
+    border-color: #D97706;
+  }
+}
+
+.avatar-breathing {
+  animation: breathingGlow 3.6s infinite ease-in-out;
+}
+
+.avatar-listening {
+  animation: listeningPulse 1.8s infinite ease-in-out;
+}
+
+/* Modal Overlay backdrop */
+.sneha-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background-color: rgba(15, 23, 42, 0.7);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+/* Regional Theme Wallpaper Container */
+.theme-wallpaper {
+  background-repeat: repeat;
+  background-size: 80px 80px;
+  min-height: 100vh;
+  transition: background-color 0.4s ease, background-image 0.4s ease;
+}
+
+/* Audio Wave Bar Animation */
+@keyframes audioWave {
+  0%, 100% {
+    height: 6px;
+    opacity: 0.5;
+  }
+  50% {
+    height: 28px;
+    opacity: 1;
+  }
+}
+
+.wave-bar-1 { animation: audioWave 0.7s infinite ease-in-out; }
+.wave-bar-2 { animation: audioWave 0.9s infinite ease-in-out 0.15s; }
+.wave-bar-3 { animation: audioWave 0.6s infinite ease-in-out 0.3s; }
+.wave-bar-4 { animation: audioWave 0.8s infinite ease-in-out 0.1s; }
+.wave-bar-5 { animation: audioWave 1.0s infinite ease-in-out 0.25s; }
+
+/* Large Tactile Voice Option Badges for seniors who cannot read */
+.voice-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 9999px;
+  font-weight: 900;
+  font-size: 1.3rem;
+  flex-shrink: 0;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+  border: 2px solid rgba(255,255,255,0.8);
+}
+
+.voice-badge-1 {
+  background: linear-gradient(135deg, #DC2626, #B91C1C);
+  color: #FFFFFF;
+}
+
+.voice-badge-2 {
+  background: linear-gradient(135deg, #2563EB, #1D4ED8);
+  color: #FFFFFF;
+}
+
+.voice-badge-3 {
+  background: linear-gradient(135deg, #16A34A, #15803D);
+  color: #FFFFFF;
+}
+
+.voice-badge-4 {
+  background: linear-gradient(135deg, #D97706, #B45309);
+  color: #FFFFFF;
+}
+
+/* Floating Voice Orb Radar Ring */
+@keyframes radarRing {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.25);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+}
+
+.radar-ring {
+  animation: radarRing 2s infinite cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* Print Styles for Doctor Report */
+@media print {
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    font-size: 11pt !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .card-elderly {
+    box-shadow: none !important;
+    border: 1px solid #CCCCCC !important;
+    page-break-inside: avoid;
+  }
+}
+
+/* Printing an approved report: only the report itself (components/clinical/ApprovedReportPrint.tsx) */
+@media print {
+  body.printing-approved-report #root {
+    display: none !important;
+  }
+  body.printing-approved-report .approved-report-print {
+    position: static !important;
+    overflow: visible !important;
+  }
+}
+
+/* Headings on theme-coloured panels: the heading rule above would make them dark on a dark colour */
+.on-theme h1, .on-theme h2, .on-theme h3, .on-theme h4 { color: #FFFFFF; }
+
+/* ── Regional wallpapers (components/common/RegionalScene.tsx) ── */
+.scene-fade-in { animation: scene-fade-in 1.2s ease-out; }
+@keyframes scene-fade-in { from { opacity: 0; } to { opacity: 1; } }
+.regional-scene .scene-drift { animation: scene-drift linear infinite; }
+@keyframes scene-drift { from { transform: translateX(-400px); } to { transform: translateX(2000px); } }
+.regional-scene .scene-fly { animation: scene-fly linear infinite; }
+@keyframes scene-fly { from { transform: translate(-200px, 0); } 50% { transform: translate(800px, -30px); } to { transform: translate(1800px, 10px); } }
+.regional-scene .scene-bob { animation: scene-bob 6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes scene-bob { 0%, 100% { transform: translateY(0) rotate(-1deg); } 50% { transform: translateY(6px) rotate(1deg); } }
+.regional-scene .scene-sway { animation: scene-sway 7s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom center; }
+@keyframes scene-sway { 0%, 100% { transform: rotate(-2deg); } 50% { transform: rotate(2deg); } }
+.regional-scene .scene-shimmer { animation: scene-shimmer 5s ease-in-out infinite; }
+@keyframes scene-shimmer { 0%, 100% { opacity: 0.15; transform: translateX(0); } 50% { opacity: 0.55; transform: translateX(18px); } }
+.regional-scene .scene-flicker { animation: scene-flicker 1.6s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom center; }
+@keyframes scene-flicker { 0%, 100% { opacity: 1; transform: scaleY(1); } 50% { opacity: 0.75; transform: scaleY(0.8); } }
+.regional-scene .scene-fall { animation: scene-fall 1.2s linear infinite; }
+@keyframes scene-fall { to { stroke-dashoffset: -40; } }
+.regional-scene .scene-mist { animation: scene-mist 40s ease-in-out infinite alternate; }
+@keyframes scene-mist { from { transform: translateX(-60px); } to { transform: translateX(60px); } }
+.regional-scene .scene-twinkle { animation: scene-twinkle 3s ease-in-out infinite; }
+@keyframes scene-twinkle { 0%, 100% { opacity: 0.9; } 50% { opacity: 0.3; } }
+.regional-scene .scene-flutter { animation: scene-flutter 2.5s ease-in-out infinite; transform-box: fill-box; transform-origin: top center; }
+@keyframes scene-flutter { 0%, 100% { transform: skewX(0deg); } 50% { transform: skewX(8deg); } }
+/* Paused (control pill, or the device asks for reduced motion): the scene stays as it is */
+.regional-scene.scene-paused * { animation-play-state: paused !important; } /* not the fade-in itself */

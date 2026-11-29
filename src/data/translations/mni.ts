@@ -1,0 +1,138 @@
+export const mni = {
+  // Brand & Header
+  appTitle: 'স্নেহা (SNEHA)',
+  appSubtitle: 'অহল-লমনগী ৱাখল চাউখৎনবা',
+  companionSubtitle: 'অদোমগী নোংমগী নুংশিবা ৱাখলগী মরুপ',
+  namaste: 'খুরুমজরি',
+  peacefulMorning: 'অয়ুক্কী শুভ সকাল',
+  todayQuote: '"অদোমগী নোক্তোলনা পুম্নমক্তা নুংঙাইবা পুরকই। লোয়ননা ৱাখলবু নুংঙাইজহন্নবা খনসি।',
+  editProfileMemories: 'প্রোফাইল অমসুং নিংশিংবা শেমদোকপা',
+  talkToSneha: 'স্নেহাগা ৱারী শানসি',
+  tapAnytimeToSpeak: 'ৱা ঙাংনবা নম্বীয়ু',
+  
+  // Vitality & Metrics
+  todayVitality: "ঙসিগী ৱাখলগী থৌনা",
+  optimal: 'ফরবা',
+  continuousPersonalization: 'মীয়ামগী মতুং ইন্না শেমদোকপা',
+  adaptiveCycleDesc: 'চৎথরিবা চক্ৰ',
+  tryObserveLearnAdapt: 'হোৎনবা → য়েংবা → তম্বা → শেমদোকপা',
+  memoryBankSize: 'নিংশিং ভাণ্ডার',
+  facts: 'মচাক',
+  offlineKnowledgeGraph: 'অফলাইন জ্ঞান',
+
+  // Navigation & Modes
+  highContrast: 'ময়েক শেংবা (High Contrast)',
+  patient: 'অহল (Patient)',
+  caregiver: 'লুচিংবা (Caregiver)',
+  clinical: 'দোক্তর (Doctor)',
+  enterPin: 'পিন নম্বর চংবীয়ু (PIN)',
+  pinDescription: '৪-ডিজিটকী সেক্যুরিটি পিন নম্বীয়ু।',
+  defaultPinNote: 'ডেমো পিন: 1234',
+  cancel: 'তৌদবা',
+  verify: 'য়েংশিনবা',
+  incorrectPin: 'পিন নম্বর অশোয়বা।',
+
+  // Voice Companion
+  voiceTitle: 'স্নেহাগা খোঞ্জেলগা লোয়ননা ৱারী শানবা',
+  voiceSubtitle: 'মৈতৈলোন্দা ৱা ঙাংই • নিংশিং ভাণ্ডার সক্ৰিয়',
+  listeningVoice: '🎙️ অদোমগী খোঞ্জেল তাশিল্লি...',
+  listeningDesc: 'অদোমগী অপাম্বদা তপ্না ঙাংবীয়ু',
+  snehaSpeaking: 'স্নেহানা ৱা ঙাংলি',
+  listenResponse: 'স্নেহাগী পাউখুম তারসি',
+  tapToSpeakBtn: 'স্নেহাগা ৱারী শাননবা নম্বীয়ু',
+  orTapTopic: 'নত্রগা মখাগী হিরমদা ৱারী শানসি',
+  hearAloud: 'খোঞ্জেল তারসি',
+  typePlaceholder: 'মফমসিদা ইবীরগা ৱারী শানবসু য়াই...',
+  memoryUpdated: 'নিংশিং ভাণ্ডার অপদেৎ তৌরে:',
+  voiceClose: 'থিংজিনবা',
+
+  // Contextual Reminders & Care
+  contextualTitle: 'পুন্সিগী নিংশিংবা তানফম',
+  innovationBadge: 'ইনোভেশন #২',
+  contextualSubtitle: 'নোংমগী চা অমসুং লৈকোইগা শম্নহনবা',
+  recalledBadge: 'নিংশিংলক্লে',
+  yourAnswer: 'অদোমগী পাউখুম:',
+  verifiedMemory: '(নিংশিং ভাণ্ডারগা য়েংশিনবা)',
+  medicationsTitle: 'হিদাক অমসুং চেকশিন থৌরাং',
+  medicationsSubtitle: 'অকক্নবা হকশেলগী পাউ • কেদৌনুংদা মাংবা নত্তে',
+  strictIndependence: 'অখন্নবা হকশেল চেকশিনবা',
+  takenAtTime: '✓ চারে',
+  markTaken: 'হিদাক চারে হায়না মশক তাকউ',
+  markNotTaken: 'চাদ্রি',
+
+  // Cognitive Activity Engine
+  activitiesTitle: 'নোংমগী ৱাখলগী শান্নপোৎ',
+  activitiesSubtitle: 'নিংশিংবা অমসুং লোন হেনগৎনবা হোৎনবদা মতেং ওইবা শান্নপোৎ।',
+  startExercise: 'শান্নবা হৌসি',
+  backToActivities: 'শান্নপোৎ লিশ্ত্তা হঞ্জিনবা',
+  adaptedLevel: 'থাক',
+  ofFive: '/ ৫',
+  questionProgress: 'ৱাহং',
+  ofTotal: '/',
+  scoreLabel: 'নম্বর:',
+  needHint: 'মতেং দরকার লৈব্রা?',
+  showClue: 'সংকেত য়েংসি',
+  clueOne: 'সংকেত ১:',
+  clueTwo: 'সংকেত ২:',
+  wellDone: 'য়াম্না ফরে! পাউখুম চুম্লে!',
+  splendidJob: 'অঙকপা থবক!',
+  remarkableObservation: 'চাউরবা য়েংশিনবা!',
+  perfectSequencing: 'মরেং চুম্না লৈরে!',
+  splendidRecall: 'নুংঙাইরবা নিংশিংবা!',
+  takeYourTime: 'তপ্না খনবীদুনা পাউখুম পীয়ু।',
+  verifySequence: 'মরেং য়েংশিনবা',
+  nextPuzzle: 'মথংগী শান্নপোৎ',
+  finishHome: 'অহানবা স্ক্রীন্দা হঞ্জিনবা',
+  readyForQuestions: 'ৱাহংগী শেম-শাবা',
+  listenStory: 'স্নেহাগী ৱারী তারসি',
+  pauseVoice: 'খোঞ্জেল লেপহনবা',
+
+  // Activity Modules Titles & Descs
+  photoRecall: 'ইমুংগী ফোতো মশক খংদোকপা',
+  photoRecallDesc: 'খংন-হৈনবা মী অমসুং নিংশিং মফমশিং খংদোকপা',
+  photoQuestion: 'ফোতোসিদা লৈরিবা মী অসি কনানো?',
+  photoClueIntro: 'নুংশিরবা মশকসিদা য়েংবীদুনা পুন্সিগী নিংশিংবা খনসি।',
+  
+  objectRecognition: 'য়ুমগী পোৎলমশিং মশক খংবা',
+  objectRecognitionDesc: 'পুন্সিদা শীজিন্নবা পোৎলম খংদোকপা',
+  objectQuestion: 'পোৎলমসিগী মমিং করি কৌজৈ বা?',
+  categoryLabel: 'মখল',
+
+  patternSequence: 'মথং মনাও শেমজিনবা',
+  patternSequenceDesc: 'অয়ুক্কী থবকশিং মথং মনাও শেমসি',
+
+  storyRecall: 'মণিপুৰী লোকগাথা অমসুং নিংশিংবা',
+  storyRecallDesc: 'নুংঙাইরবা ৱারী তারিঙৈদা নিংশিংবা',
+
+  routineRecall: 'নোংমগী মতম অমসুং চৎনবী',
+  routineRecallDesc: 'অদোমগী নোংমগী মতম শেমবা',
+  routineQuestion: 'থবকসি অদোমনা মতম করম্বদা তৌই?',
+
+  // Caregiver Portal
+  caregiverTitle: 'লুচিংবা অমসুং ইমুংগী পোর্তেল',
+  caregiverSubtitle: 'য়েংশিনবা',
+  tabOverview: 'অপুনবা য়েংশিনবা',
+  tabAnomalies: 'অহোংবা লৈরিবশিং',
+  tabMemoryBank: 'নিংশিং ভাণ্ডার',
+  tabTelemetry: 'তেলেমেট্রি',
+  vitalityCardTitle: '৭-নিগী ৱাখলগী থৌনা',
+  latencyCardTitle: 'পাউখুমগী মতম',
+  anomaliesCardTitle: 'চেকশিনবা মশক',
+  sessionsCardTitle: 'শান্নখিবা মশিং',
+  anomalyCalloutTitle: 'লুচিংবগী প্রিন্সিপল',
+  anomalyCalloutDesc: 'স্নেহানা নুমিৎ ৭ নত্রগা হেন্না চৎথরকপা অহোংবশিংদা য়েংশিল্লি।',
+  verifyActiveFlag: 'চুম্লে হায়বা',
+
+  // Clinical Report
+  doctorReportTitle: 'দোক্তরগী ক্লিনিক্যাল রিপোর্ট',
+  doctorReportSubtitle: 'দোক্তরনা য়েংশিন্নবা শেমখিবা রিপোর্ট',
+  printReport: 'প্রিন্ট / PDF',
+  clinicalNoticeHeader: 'ক্লিনিক্যাল নোটিফিকেশন:',
+  clinicalNoticeBody: 'রিপোর্ট অসি কেবল য়েংশিনবগী তথ্য ওইনা শীজিন্নগদবনি।',
+
+  // Spoken feedback strings for TTS
+  voiceSpokenCorrect: 'য়াম্না ফরে! অদোমগী পাউখুম চুম্লে!',
+  voiceSpokenTryAgain: 'তপ্না খনবীদুনা অমুক হন্না হোৎনবীয়ু।',
+  voiceSpokenClue: 'সংকেত অমা পীরসি:',
+  voiceSpokenPerfectSequence: 'অঙকপা মওংদা মরেং চুম্না শেম্লে!'
+};
